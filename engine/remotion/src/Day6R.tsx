@@ -74,7 +74,7 @@ const S4: React.FC = () => {             // typed quote over the Manim arena
       <ManimLayer src="m/M6_Arena.webm" top={800} size={1000} />
       <div style={{ position: 'absolute', top: 210, left: 0, right: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 4 }}>
         {rows.map((r, i) => {
-          const n = Math.floor(ramp(frame, C.at(3, fr[i]), Math.max(6, r.length * 1.1), EASE.linear) * r.length);
+          const n = Math.floor(ramp(frame, C.at(3, fr[i]), Math.max(6, r.length * 0.65), EASE.linear) * r.length);
           const hero = i === 2;
           return (
             <div key={i} style={{ position: 'relative', ...type(hero ? 110 : 56, hero ? 800 : 500), fontFamily: hero ? SANS : SERIF, color: hero ? P.main : P.ink, minHeight: hero ? 150 : 70, whiteSpace: 'pre' }}>

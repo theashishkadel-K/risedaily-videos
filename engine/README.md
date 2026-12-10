@@ -13,6 +13,6 @@ How each daily video is made (shotcraft × Manim remix, "Hype 3" voice):
 3. **Kinetic type + assembly** (`remotion/`): `kit.tsx` holds the video-shotcraft motion grammar (type entrance,
    marker underline, outline-word-fill, list reveal, word roll) and `ManimLayer`; `DayNR.tsx` files are worked
    examples. `npm install`, put clips in `public/m/`, copy timing to `src/tNN.json`, then
-   `npx remotion render src/index.ts DayNR out/DayNR.mp4 --muted` (needs a Chrome; concurrency 2).
+   `npx remotion render src/index.ts DayNR out/DayNR.mp4 --muted` (needs a Chrome; ALWAYS add --concurrency=1: higher concurrency produced blank glitch frames).
 4. **Finish**: cinematic-film `burn_captions.py --style highlighter` with the narration, libx264 crf 23.
 No whoosh/riser/boom transition sounds.
