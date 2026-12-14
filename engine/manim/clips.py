@@ -147,3 +147,58 @@ class M7_Steps(Scene):          # line 8: becoming the one who shows up — one 
         self.add(climber)
         self.play(MoveAlongPath(climber, VMobject().set_points_as_corners(tops)), run_time=max(0.6, T - min(2.6, T - 1.2) - 0.3), rate_func=linear)
         hold(self, T, T - 0.2)
+
+
+# ---------------- News 2026-12-14: Team Liquid reverse sweep ----------------
+ARC = {"main": "#c6ff3d", "two": "#ff3d8b", "ink": "#f6f0ff", "soft": "#6a5a88"}
+NP = "n20261214"
+
+
+class N14_Twice(Scene):         # line 3: beaten twice, both 2-0 — two rows of lost games
+    def construct(self):
+        T = shot_len(NP, 2)
+        rows = VGroup()
+        for r in range(2):
+            boxes = VGroup(*[RoundedRectangle(corner_radius=0.15, width=1.5, height=1.5, color=ARC["two"], stroke_width=6,
+                                              fill_color=ARC["two"], fill_opacity=0.18) for _ in range(2)]).arrange(RIGHT, buff=0.5)
+            xs = VGroup(*[VGroup(Line(b.get_corner(UL) * 0 + b.get_center() + UL * 0.45, b.get_center() + DR * 0.45, color=ARC["two"], stroke_width=9),
+                                 Line(b.get_center() + UR * 0.45, b.get_center() + DL * 0.45, color=ARC["two"], stroke_width=9)) for b in boxes])
+            rows.add(VGroup(boxes, xs))
+        rows.arrange(DOWN, buff=0.9)
+        used = 0
+        for row in rows:
+            self.play(LaggedStart(*[GrowFromCenter(b) for b in row[0]], lag_ratio=0.3), run_time=0.6)
+            self.play(LaggedStart(*[Create(x) for x in row[1]], lag_ratio=0.3), run_time=0.5)
+            used += 1.1
+        hold(self, T, used)
+
+
+class N14_Streak(Scene):        # line 4: twenty straight wins fill the grid
+    def construct(self):
+        T = shot_len(NP, 3)
+        sq = VGroup(*[Square(1.05, color=ARC["two"], fill_color=ARC["two"], fill_opacity=0.85, stroke_width=3) for _ in range(20)])
+        sq.arrange_in_grid(rows=4, cols=5, buff=0.3)
+        frames = sq.copy().set_fill(opacity=0).set_stroke(color=ARC["soft"], width=3)
+        self.add(frames)
+        run = min(2.2, T - 1.0)
+        self.play(LaggedStart(*[FadeIn(s, scale=0.4) for s in sq], lag_ratio=0.12), run_time=run)
+        self.play(sq[-2:].animate.set_stroke(color=ARC["ink"], width=8), run_time=0.4)
+        hold(self, T, run + 0.4)
+
+
+class N14_Swing(Scene):         # line 7: the series swing -1, -2, -1, 0, +1 crossing the line
+    def construct(self):
+        T = shot_len(NP, 6)
+        ax = Axes(x_range=[0, 5, 1], y_range=[-2.4, 1.6, 1], x_length=7.6, y_length=6.0,
+                  axis_config={"color": ARC["soft"], "include_ticks": False, "stroke_width": 3})
+        zero = DashedLine(ax.c2p(0, 0), ax.c2p(5, 0), color=ARC["ink"], stroke_width=3, dash_length=0.18)
+        pts = [(0, 0), (1, -1), (2, -2), (3, -1), (4, 0), (5, 1)]
+        down = VMobject(color=ARC["two"], stroke_width=9).set_points_as_corners([ax.c2p(*p) for p in pts[:3]])
+        up = VMobject(color=ARC["main"], stroke_width=11).set_points_as_corners([ax.c2p(*p) for p in pts[2:]])
+        dots = VGroup(*[Dot(ax.c2p(*p), radius=0.12, color=ARC["two"] if i <= 2 else ARC["main"]) for i, p in enumerate(pts)])
+        self.play(Create(zero), FadeIn(ax), run_time=0.4)
+        self.play(Create(down), FadeIn(dots[:3]), run_time=0.6)
+        r = max(0.8, min(1.6, T - 1.6))
+        self.play(Create(up), LaggedStart(*[GrowFromCenter(d) for d in dots[3:]], lag_ratio=0.4), run_time=r, rate_func=linear)
+        self.play(dots[-1].animate.scale(2.2), run_time=0.3)
+        hold(self, T, 1.3 + r)
