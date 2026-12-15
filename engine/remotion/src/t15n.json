@@ -1,0 +1,98 @@
+{
+  "total_duration": 39.392,
+  "lead_in": 0.12,
+  "tail_out": 1.6,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "t1",
+      "caption": "Three finals. Three losses.",
+      "vo": "Three finals! Three losses!",
+      "start": 0.12,
+      "end": 1.958,
+      "duration": 1.838
+    },
+    {
+      "id": 2,
+      "scene": "t1",
+      "caption": "Duke women's soccer lost the national final in 1992. Again in 2011. Again in 2015.",
+      "vo": "Duke women's soccer lost the national final in nineteen ninety-two! Again in twenty eleven! Again in twenty fifteen!",
+      "start": 2.458,
+      "end": 9.008,
+      "duration": 6.549
+    },
+    {
+      "id": 3,
+      "scene": "t1",
+      "caption": "Sunday, they were back in the final. Against the number one seed, Vanderbilt.",
+      "vo": "Sunday, they were back in the final! Against the number one seed, Vanderbilt!",
+      "start": 9.328,
+      "end": 12.905,
+      "duration": 3.577
+    },
+    {
+      "id": 4,
+      "scene": "t1",
+      "caption": "One-one. Overtime. Then a second overtime.",
+      "vo": "One, one! Overtime! Then a second overtime!",
+      "start": 13.225,
+      "end": 16.27,
+      "duration": 3.045
+    },
+    {
+      "id": 5,
+      "scene": "t1",
+      "caption": "103rd minute. Avery Oder shoots. Goal!",
+      "vo": "One hundred and third minute! Avery Oder shoots. Goal!",
+      "start": 16.59,
+      "end": 19.956,
+      "duration": 3.366
+    },
+    {
+      "id": 6,
+      "scene": "t2",
+      "caption": "Duke 2, Vanderbilt 1. Their first national title. Ever.",
+      "vo": "Duke two, Vanderbilt one! Their first national title. Ever!",
+      "start": 20.276,
+      "end": 23.984,
+      "duration": 3.708
+    },
+    {
+      "id": 7,
+      "scene": "t2",
+      "caption": "Here's the truth: losing a final means you made it to the final.",
+      "vo": "Here's the truth. Losing a final means you made it to the final!",
+      "start": 24.304,
+      "end": 27.819,
+      "duration": 3.515
+    },
+    {
+      "id": 8,
+      "scene": "t2",
+      "caption": "So today, go back to the thing that beat you, and take one more shot.",
+      "vo": "So today, go back to the thing that beat you. And take one more shot!",
+      "start": 28.139,
+      "end": 31.608,
+      "duration": 3.469
+    },
+    {
+      "id": 9,
+      "scene": "t2",
+      "caption": "What final are you going back to? Comment below.",
+      "vo": "What final are you going back to? Comment below!",
+      "start": 31.928,
+      "end": 34.506,
+      "duration": 2.577
+    },
+    {
+      "id": 10,
+      "scene": "t2",
+      "caption": "Because three finals, three losses, was never the end.",
+      "vo": "Because three finals, three losses, was never the end!",
+      "start": 34.956,
+      "end": 37.792,
+      "duration": 2.836
+    }
+  ]
+}

@@ -202,3 +202,94 @@ class N14_Swing(Scene):         # line 7: the series swing -1, -2, -1, 0, +1 cro
         self.play(Create(up), LaggedStart(*[GrowFromCenter(d) for d in dots[3:]], lag_ratio=0.4), run_time=r, rate_func=linear)
         self.play(dots[-1].animate.scale(2.2), run_time=0.3)
         hold(self, T, 1.3 + r)
+
+
+# ---------------- News 2026-12-15: Duke's first national title after three lost finals ----------------
+PIT = {"main": "#ffd23f", "two": "#ff5a4e", "ink": "#f3fff8", "soft": "#3f6b57"}
+NP15 = "n20261215"
+
+
+def line_frac(project, k, frac):
+    """seconds into shot k at a fraction of its spoken line."""
+    d = json.load(open(f"/home/claude/films/{project}/audio/timing.json"))
+    seg = d["segments"]
+    s0 = 0 if k == 0 else seg[k]["start"] - 8 / 30
+    return seg[k]["start"] + (seg[k]["end"] - seg[k]["start"]) * frac - s0
+
+
+class N15_Finals(Scene):        # line 2: three finals on a timeline, each crossed out; a fourth slot waits
+    def construct(self):
+        T = shot_len(NP15, 1)
+        line = Line(LEFT * 4.0, RIGHT * 4.0, color=PIT["soft"], stroke_width=5)
+        xs = [-3.3, -1.1, 1.1, 3.3]
+        years = ["1992", "2011", "2015", "2026"]
+        nodes = VGroup(*[Circle(radius=0.62, color=PIT["two"] if i < 3 else PIT["soft"], stroke_width=7,
+                                fill_color=PIT["two"] if i < 3 else PIT["main"], fill_opacity=0.12 if i < 3 else 0.0).move_to([x, 0, 0])
+                         for i, x in enumerate(xs)])
+        labels = VGroup(*[Text(y, font=FONT, weight=BOLD, color=PIT["ink"] if i < 3 else PIT["soft"]).scale(0.62).move_to([x, -1.25, 0])
+                          for i, (x, y) in enumerate(zip(xs, years))])
+        crosses = VGroup(*[VGroup(Line([x - 0.36, 0.36, 0], [x + 0.36, -0.36, 0], color=PIT["two"], stroke_width=10),
+                                  Line([x + 0.36, 0.36, 0], [x - 0.36, -0.36, 0], color=PIT["two"], stroke_width=10)) for x in xs[:3]])
+        q = Text("?", font=FONT, weight=BOLD, color=PIT["main"]).scale(1.1).move_to([xs[3], 0, 0])
+        self.play(Create(line), run_time=0.35)
+        used = 0.35
+        hits = [line_frac(NP15, 1, f) for f in (0.42, 0.66, 0.9)]
+        for i, t in enumerate(hits):
+            pre = max(0.0, t - 0.45 - used)
+            if pre > 0:
+                self.wait(pre); used += pre
+            self.play(GrowFromCenter(nodes[i]), FadeIn(labels[i], shift=UP * 0.2), run_time=0.25)
+            self.play(Create(crosses[i]), run_time=0.2)
+            used += 0.45
+        self.play(FadeIn(nodes[3]), FadeIn(labels[3]), FadeIn(q, scale=1.6), run_time=0.35)
+        used += 0.35
+        hold(self, T, used)
+
+
+class N15_Clock(Scene):         # line 4: the match clock runs past 90 into two overtimes
+    def construct(self):
+        T = shot_len(NP15, 3)
+        R = 3.3
+        base = Circle(radius=R, color=PIT["soft"], stroke_width=10)
+        ticks = VGroup(*[Line([0, R - 0.25, 0], [0, R + 0.25, 0], color=PIT["soft"], stroke_width=4).rotate(-a * DEGREES, about_point=ORIGIN)
+                         for a in range(0, 360, 30)])
+        self.add(base, ticks)
+        def arc(a0, a1, col, w):
+            return Arc(radius=R, start_angle=PI / 2 - a0 * TAU / 110, angle=-(a1 - a0) * TAU / 110, color=col, stroke_width=w)
+        reg = arc(0, 90, PIT["ink"], 16)
+        ot1 = arc(90, 100, PIT["main"], 22)
+        ot2 = arc(100, 110, PIT["two"], 22)
+        t1, t2 = line_frac(NP15, 3, 0.38), line_frac(NP15, 3, 0.78)
+        r0 = max(0.5, t1 - 0.2)
+        self.play(Create(reg), run_time=r0, rate_func=smooth)
+        self.play(Create(ot1), run_time=0.45)
+        w = max(0.0, t2 - (r0 + 0.45))
+        if w: self.wait(w)
+        self.play(Create(ot2), run_time=0.45)
+        hold(self, T, r0 + 0.9 + w)
+
+
+class N15_Goal(Scene):          # line 5: a shot from the left, into the far corner; the net bulges
+    def construct(self):
+        T = shot_len(NP15, 4)
+        post = VGroup(Line([-3.2, 1.2, 0], [-3.2, 3.6, 0]), Line([-3.2, 3.6, 0], [3.2, 3.6, 0]), Line([3.2, 3.6, 0], [3.2, 1.2, 0]))
+        post.set_stroke(PIT["ink"], 10)
+        net = VGroup(*[Line([x, 1.2, 0], [x, 3.6, 0]) for x in np.arange(-2.6, 3.0, 0.6)],
+                     *[Line([-3.2, y, 0], [3.2, y, 0]) for y in np.arange(1.6, 3.6, 0.4)]).set_stroke(PIT["soft"], 2.5)
+        ground = Line([-4.2, 1.2, 0], [4.2, 1.2, 0], color=PIT["soft"], stroke_width=4)
+        box = VGroup(Line([-2.4, 1.2, 0], [-2.4, -1.4, 0]), Line([-2.4, -1.4, 0], [2.4, -1.4, 0]), Line([2.4, -1.4, 0], [2.4, 1.2, 0])).set_stroke(PIT["soft"], 4)
+        self.play(FadeIn(net), Create(post), Create(ground), Create(box), run_time=0.45)
+        start = np.array([-2.9, -3.3, 0])
+        ball = Dot(start, radius=0.24, color=PIT["main"])
+        self.play(GrowFromCenter(ball), run_time=0.25)
+        shoot = line_frac(NP15, 4, 0.58)
+        w = max(0.0, shoot - 0.7)
+        if w: self.wait(w)
+        end = np.array([2.55, 3.0, 0])
+        path = ArcBetweenPoints(start, end, angle=-PI / 5)
+        trail = TracedPath(ball.get_center, stroke_color=PIT["main"], stroke_width=8, dissipating_time=0.6)
+        self.add(trail)
+        self.play(MoveAlongPath(ball, path), run_time=0.5, rate_func=rush_into)
+        flash = Circle(radius=0.3, color=PIT["main"], stroke_width=10).move_to(end)
+        self.play(net.animate.set_stroke(PIT["main"], 4), flash.animate.scale(5).set_stroke(opacity=0), run_time=0.4)
+        hold(self, T, 0.7 + w + 0.9)
