@@ -2,3 +2,4 @@ engine/remotion/node_modules/
 engine/remotion/out/
 engine/remotion/public/
 __pycache__/
+engine/manim/media/
