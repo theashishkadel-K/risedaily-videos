@@ -293,3 +293,95 @@ class N15_Goal(Scene):          # line 5: a shot from the left, into the far cor
         flash = Circle(radius=0.3, color=PIT["main"], stroke_width=10).move_to(end)
         self.play(net.animate.set_stroke(PIT["main"], 4), flash.animate.scale(5).set_stroke(opacity=0), run_time=0.4)
         hold(self, T, 0.7 + w + 0.9)
+
+
+# ---------------- News 2026-12-16: Oregon State's first national title, an 85th-minute solo goal ----------------
+NEO = {"main": "#3ef0d0", "two": "#ff4f8b", "ink": "#f2f0ff", "soft": "#4a4680"}
+NP16 = "n20261216"
+
+
+class N16_Bracket(Scene):       # line 4: semifinal vs the top seed decided on penalties, then the final slot
+    def construct(self):
+        T = shot_len(NP16, 3)
+        def box(y, x, txt, col):
+            r = RoundedRectangle(corner_radius=0.18, width=3.3, height=1.0, color=col, stroke_width=6).move_to([x, y, 0])
+            t = Text(txt, font=FONT, weight=BOLD, color=col).scale(0.5).move_to(r)
+            return VGroup(r, t)
+        a = box(2.2, -2.2, "OREGON ST", NEO["ink"])
+        b = box(-0.2, -2.2, "SMU  (No.1)", NEO["soft"])
+        conn = VGroup(Line([-0.55, 2.2, 0], [0.3, 2.2, 0]), Line([-0.55, -0.2, 0], [0.3, -0.2, 0]),
+                      Line([0.3, 2.2, 0], [0.3, -0.2, 0]), Line([0.3, 1.0, 0], [1.1, 1.0, 0])).set_stroke(NEO["soft"], 5)
+        fin = box(1.0, 2.75, "FINAL", NEO["main"])
+        pens = VGroup(*[Circle(radius=0.2, color=NEO["two"], stroke_width=5).move_to([-3.4 + i * 0.6, -2.2, 0]) for i in range(5)])
+        ptxt = Text("PENALTIES", font=FONT, weight=BOLD, color=NEO["two"]).scale(0.55).move_to([1.6, -2.2, 0])
+        self.play(FadeIn(a, shift=RIGHT * 0.3), FadeIn(b, shift=RIGHT * 0.3), run_time=0.35)
+        t_pen = line_frac(NP16, 3, 0.7)
+        w = max(0.0, t_pen - 0.35 - 0.5)
+        if w: self.wait(w)
+        self.play(LaggedStart(*[GrowFromCenter(p) for p in pens], lag_ratio=0.25), FadeIn(ptxt), run_time=0.5)
+        self.play(pens.animate.set_fill(NEO["two"], opacity=0.8), b.animate.set_opacity(0.35), Create(conn), run_time=0.45)
+        self.play(GrowFromCenter(fin), run_time=0.3)
+        hold(self, T, 0.35 + w + 1.25)
+
+
+class N16_Clock(Scene):         # line 5: the match clock runs to 85 of 90; the last five minutes glow
+    def construct(self):
+        T = shot_len(NP16, 4)
+        R = 3.2
+        base = Circle(radius=R, color=NEO["soft"], stroke_width=10)
+        ticks = VGroup(*[Line([0, R - 0.25, 0], [0, R + 0.25, 0], color=NEO["soft"], stroke_width=4).rotate(-a * DEGREES, about_point=ORIGIN)
+                         for a in range(0, 360, 60)])
+        self.add(base, ticks)
+        def arc(a0, a1, col, w):
+            return Arc(radius=R, start_angle=PI / 2 - a0 * TAU / 90, angle=-(a1 - a0) * TAU / 90, color=col, stroke_width=w)
+        run = arc(0, 85, NEO["ink"], 16)
+        last = arc(85, 90, NEO["two"], 26)
+        r0 = max(0.6, line_frac(NP16, 4, 0.6) - 0.1)
+        self.play(Create(run), run_time=r0, rate_func=smooth)
+        self.play(Create(last), run_time=0.3)
+        self.play(last.animate.set_stroke(width=40), rate_func=there_and_back, run_time=0.5)
+        hold(self, T, r0 + 0.8)
+
+
+class N16_Run(Scene):           # line 6: a solo run past defender after defender, into the bottom corner
+    def construct(self):
+        T = shot_len(NP16, 5)
+        S = NEO["soft"]
+        goal = VGroup(Line([-1.4, 3.9, 0], [-1.4, 4.3, 0]), Line([-1.4, 4.3, 0], [1.4, 4.3, 0]), Line([1.4, 4.3, 0], [1.4, 3.9, 0])).set_stroke(NEO["ink"], 8)
+        box = VGroup(Line([-2.6, 3.9, 0], [-2.6, 2.2, 0]), Line([-2.6, 2.2, 0], [2.6, 2.2, 0]), Line([2.6, 2.2, 0], [2.6, 3.9, 0])).set_stroke(S, 4)
+        lines = VGroup(Line([-4.2, 3.9, 0], [4.2, 3.9, 0]), Line([-4.2, -3.6, 0], [4.2, -3.6, 0]),
+                       Arc(radius=1.2, start_angle=0, angle=PI, arc_center=[0, -3.6, 0])).set_stroke(S, 4)
+        self.play(Create(lines), Create(box), Create(goal), run_time=0.4)
+        pts = [[0.2, -3.4, 0], [-1.3, -1.8, 0], [0.9, -0.4, 0], [-0.7, 1.0, 0], [0.5, 2.6, 0], [-1.05, 4.05, 0]]
+        defs = [[-0.4, -2.3, 0], [0.3, -1.0, 0], [-0.1, 0.4, 0], [0.1, 1.9, 0]]
+        xs = VGroup(*[VGroup(Line([x - 0.25, y - 0.25, 0], [x + 0.25, y + 0.25, 0]), Line([x - 0.25, y + 0.25, 0], [x + 0.25, y - 0.25, 0])).set_stroke(NEO["two"], 9)
+                      for x, y, _ in defs])
+        self.play(LaggedStart(*[GrowFromCenter(x) for x in xs], lag_ratio=0.2), run_time=0.4)
+        ball = Dot(pts[0], radius=0.2, color=NEO["main"])
+        self.play(GrowFromCenter(ball), run_time=0.2)
+        t_run = line_frac(NP16, 5, 0.3)
+        t_goal = line_frac(NP16, 5, 0.86)
+        w = max(0.0, t_run - 1.0)
+        if w: self.wait(w)
+        path = VMobject().set_points_smoothly([np.array(p) for p in pts])
+        trail = TracedPath(ball.get_center, stroke_color=NEO["main"], stroke_width=7)
+        self.add(trail)
+        dur = max(1.0, t_goal - (1.0 + w))
+        self.play(MoveAlongPath(ball, path), run_time=dur, rate_func=linear)
+        flash = Circle(radius=0.3, color=NEO["main"], stroke_width=10).move_to(pts[-1])
+        self.play(flash.animate.scale(5).set_stroke(opacity=0), goal.animate.set_stroke(NEO["main"]), run_time=0.4)
+        hold(self, T, 1.0 + w + dur + 0.4)
+
+
+class N16_Five(Scene):          # line 9: a session of sixty blocks; the last five light up
+    def construct(self):
+        T = shot_len(NP16, 8)
+        cells = VGroup(*[Square(side_length=0.62, stroke_width=3, color=NEO["soft"]) for _ in range(60)]).arrange_in_grid(6, 10, buff=0.13)
+        cells.move_to(ORIGIN)
+        self.play(LaggedStart(*[FadeIn(c) for c in cells], lag_ratio=0.01), run_time=0.5)
+        self.play(*[c.animate.set_fill(NEO["soft"], opacity=0.5) for c in cells[:55]], run_time=0.35)
+        t0 = line_frac(NP16, 8, 0.25)
+        w = max(0.0, t0 - 0.85)
+        if w: self.wait(w)
+        self.play(LaggedStart(*[c.animate.set_fill(NEO["main"], opacity=0.95).set_stroke(NEO["main"], 5) for c in cells[55:]], lag_ratio=0.3), run_time=0.9)
+        hold(self, T, 0.85 + w + 0.9)
