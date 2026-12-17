@@ -385,3 +385,110 @@ class N16_Five(Scene):          # line 9: a session of sixty blocks; the last fi
         if w: self.wait(w)
         self.play(LaggedStart(*[c.animate.set_fill(NEO["main"], opacity=0.95).set_stroke(NEO["main"], 5) for c in cells[55:]], lag_ratio=0.3), run_time=0.9)
         hold(self, T, 0.85 + w + 0.9)
+
+
+# ---------------- News 17 Dec 2026 — Mamelodi Sundowns reach the Intercontinental Cup final ----------------
+NP17 = "n17"
+DSK = {"main": "#ffb21f", "two": "#59b8ff", "ink": "#fff3e6", "soft": "#a98a8f"}
+
+
+def _n17_axis():
+    ax = Line([-3.9, 0, 0], [3.9, 0, 0]).set_stroke(DSK["soft"], 5)
+    xs = {"2010": -3.0, "2013": -0.9, "2026": 2.8}
+    ticks = VGroup(*[Line([x, -0.18, 0], [x, 0.18, 0]).set_stroke(DSK["soft"], 5) for x in xs.values()])
+    yrs = VGroup(*[Text(y, font=FONT, weight=BOLD, color=DSK["ink"]).scale(0.55).move_to([x, -0.75, 0]) for y, x in xs.items()])
+    return ax, ticks, yrs, xs
+
+
+def _n17_club(x, name, col, up=True):
+    d = Dot([x, 0, 0], radius=0.26, color=col)
+    t = Text(name, font=FONT, weight=BOLD, color=col).scale(0.6)
+    t.move_to([x, 1.05 if up else -1.55, 0])
+    if t.width > 3.6: t.scale_to_fit_width(3.6)
+    if t.get_left()[0] < -4.1: t.shift(RIGHT * (-4.1 - t.get_left()[0]))
+    return d, t
+
+
+class N17_Timeline(Scene):      # line 2: only two African clubs had reached the final: 2010, 2013; a third slot waits
+    def construct(self):
+        T = shot_len(NP17, 1)
+        ax, ticks, yrs, xs = _n17_axis()
+        self.play(Create(ax), FadeIn(ticks), FadeIn(yrs), run_time=0.5)
+        d1, t1 = _n17_club(xs["2010"], "TP MAZEMBE", DSK["ink"])
+        d2, t2 = _n17_club(xs["2013"], "RAJA CASABLANCA", DSK["ink"])
+        t2.move_to([xs["2013"], 1.85, 0])
+        w = max(0.0, line_frac(NP17, 1, 0.45) - 0.5)
+        if w: self.wait(w)
+        self.play(GrowFromCenter(d1), FadeIn(t1, shift=UP * 0.2), run_time=0.35)
+        self.play(GrowFromCenter(d2), FadeIn(t2, shift=UP * 0.2), run_time=0.35)
+        slot = DashedVMobject(Circle(radius=0.3, color=DSK["two"], stroke_width=5), num_dashes=12).move_to([xs["2026"], 0, 0])
+        q = Text("?", font=FONT, weight=BOLD, color=DSK["two"]).scale(0.6).move_to([xs["2026"], 1.05, 0])
+        self.play(Create(slot), FadeIn(q), run_time=0.4)
+        hold(self, T, 0.5 + w + 1.1)
+
+
+class N17_Third(Scene):         # line 3: the third dot lands on 2026, with a ring pulse
+    def construct(self):
+        T = shot_len(NP17, 2)
+        ax, ticks, yrs, xs = _n17_axis()
+        d1, t1 = _n17_club(xs["2010"], "TP MAZEMBE", DSK["soft"])
+        d2, t2 = _n17_club(xs["2013"], "RAJA CASABLANCA", DSK["soft"])
+        t2.move_to([xs["2013"], 1.85, 0])
+        slot = DashedVMobject(Circle(radius=0.3, color=DSK["two"], stroke_width=5), num_dashes=12).move_to([xs["2026"], 0, 0])
+        self.add(ax, ticks, yrs, d1, t1, d2, t2, slot)
+        d3, t3 = _n17_club(xs["2026"], "SUNDOWNS", DSK["main"])
+        d3.scale(1.25)
+        w = max(0.0, line_frac(NP17, 2, 0.55))
+        self.wait(w)
+        ring = Circle(radius=0.35, color=DSK["main"], stroke_width=6).move_to(d3)
+        self.play(GrowFromCenter(d3), FadeOut(slot), FadeIn(t3, shift=UP * 0.2), run_time=0.35)
+        self.play(ring.animate.scale(3.2).set_stroke(opacity=0), run_time=0.6)
+        hold(self, T, w + 0.95)
+
+
+class N17_Path(Scene):          # line 5: the path — Al Ahli beaten, Palmeiras on penalties, then the final
+    def construct(self):
+        T = shot_len(NP17, 4)
+        def node(y, txt, col, sub=None):
+            r = RoundedRectangle(corner_radius=0.2, width=7.4, height=1.1, color=col, stroke_width=6).move_to([0, y, 0])
+            t = Text(txt, font=FONT, weight=BOLD, color=col).scale(0.6)
+            t.move_to([-3.4 + t.width / 2, y, 0])
+            g = VGroup(r, t)
+            if sub:
+                st = Text(sub, font=FONT, weight=BOLD, color=col).scale(0.5)
+                g.add(st.move_to([3.4 - st.width / 2, y, 0]))
+            return g
+        a = node(2.6, "AL AHLI", DSK["soft"], "BEATEN")
+        b = node(0.6, "PALMEIRAS", DSK["ink"])
+        f = node(-1.4, "THE FINAL", DSK["main"])
+        l1 = Line([0, 2.07, 0], [0, 1.13, 0]).set_stroke(DSK["soft"], 6)
+        l2 = Line([0, 0.07, 0], [0, -0.87, 0]).set_stroke(DSK["main"], 6)
+        self.add(a, l1)
+        self.play(FadeIn(b, shift=DOWN * 0.2), run_time=0.35)
+        pens = VGroup(*[Circle(radius=0.15, color=DSK["two"], stroke_width=5).move_to([i * 0.42, 0, 0]) for i in range(5)])
+        pens.move_to([3.4 - pens.width / 2, 0.6, 0])
+        w = max(0.0, line_frac(NP17, 4, 0.5) - 0.35)
+        self.wait(w)
+        self.play(LaggedStart(*[GrowFromCenter(p) for p in pens], lag_ratio=0.2), run_time=0.3)
+        self.play(pens.animate.set_fill(DSK["two"], opacity=0.85), b.animate.set_color(DSK["two"]), run_time=0.25)
+        self.play(Create(l2), GrowFromCenter(f), run_time=0.3)
+        hold(self, T, 0.35 + w + 0.85)
+
+
+class N17_Stage(Scene):         # line 9: a crowd stays at the bottom; one dot climbs the stairs onto the lit stage
+    def construct(self):
+        T = shot_len(NP17, 8)
+        steps = VMobject().set_points_as_corners([[-3.6, -2.6, 0], [-2.4, -2.6, 0], [-2.4, -1.7, 0], [-1.2, -1.7, 0], [-1.2, -0.8, 0],
+                                                  [0, -0.8, 0], [0, 0.1, 0], [1.2, 0.1, 0], [1.2, 1.0, 0], [3.8, 1.0, 0]]).set_stroke(DSK["soft"], 6)
+        stage = Line([1.2, 1.0, 0], [3.8, 1.0, 0]).set_stroke(DSK["main"], 10)
+        cone = Polygon([2.5, 3.9, 0], [1.3, 1.05, 0], [3.7, 1.05, 0], color=DSK["main"], stroke_width=0).set_fill(DSK["main"], opacity=0.16)
+        rnd = random.Random(17)
+        crowd_ = VGroup(*[Dot([rnd.uniform(-3.9, -2.6), rnd.uniform(-3.6, -2.85), 0], radius=0.09, color=DSK["soft"]) for _ in range(26)])
+        me = Dot([-2.9, -2.4, 0], radius=0.17, color=DSK["two"])
+        self.play(Create(steps), FadeIn(crowd_, lag_ratio=0.02), FadeIn(me), run_time=0.6)
+        path = VMobject().set_points_as_corners([[-2.9, -2.4, 0], [-2.4, -2.4, 0], [-2.1, -1.5, 0], [-1.2, -1.5, 0], [-0.9, -0.6, 0],
+                                                 [0, -0.6, 0], [0.3, 0.3, 0], [1.2, 0.3, 0], [1.5, 1.2, 0], [2.5, 1.2, 0]])
+        climb = max(1.0, line_frac(NP17, 8, 0.45) - 0.6)
+        self.play(MoveAlongPath(me, path), run_time=climb, rate_func=smooth)
+        self.play(FadeIn(cone), Create(stage), me.animate.set_color(DSK["main"]).scale(1.3), run_time=0.4)
+        hold(self, T, 0.6 + climb + 0.4)

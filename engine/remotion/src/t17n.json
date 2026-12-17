@@ -1,0 +1,116 @@
+{
+  "total_duration": 41.439,
+  "lead_in": 0.12,
+  "tail_out": 1.6,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "They lost the final. It's still a win!",
+      "vo": "They lost the final. It's still a win!",
+      "start": 0.12,
+      "end": 2.087,
+      "duration": 1.967
+    },
+    {
+      "id": 2,
+      "scene": "T02_story",
+      "caption": "Before this week, only two African clubs had ever reached FIFA's world club final.",
+      "vo": "Before this week, only two African clubs had ever reached FIFA's world club final!",
+      "start": 2.587,
+      "end": 7.174,
+      "duration": 4.587
+    },
+    {
+      "id": 3,
+      "scene": "T02_story",
+      "caption": "On Wednesday, Mamelodi Sundowns from South Africa became the third.",
+      "vo": "On Wednesday, Mamelodi Sundowns, from South Africa, became the third!",
+      "start": 7.494,
+      "end": 11.506,
+      "duration": 4.012
+    },
+    {
+      "id": 4,
+      "scene": "T02_story",
+      "caption": "To get there, they beat Al Ahli of Saudi Arabia.",
+      "vo": "To get there, they beat Al Ahli, of Saudi Arabia!",
+      "start": 11.826,
+      "end": 14.368,
+      "duration": 2.542
+    },
+    {
+      "id": 5,
+      "scene": "T02_story",
+      "caption": "Then Palmeiras of Brazil, on penalties.",
+      "vo": "Then Palmeiras, of Brazil, on penalties!",
+      "start": 14.688,
+      "end": 16.674,
+      "duration": 1.986
+    },
+    {
+      "id": 6,
+      "scene": "T02_story",
+      "caption": "In the final: the champions of Europe, Paris Saint-Germain.",
+      "vo": "In the final? The champions of Europe. Paris Saint-Germain!",
+      "start": 16.994,
+      "end": 20.429,
+      "duration": 3.435
+    },
+    {
+      "id": 7,
+      "scene": "T02_story",
+      "caption": "They lost, 2-0.",
+      "vo": "They lost. Two, nil.",
+      "start": 20.749,
+      "end": 22.198,
+      "duration": 1.448
+    },
+    {
+      "id": 8,
+      "scene": "T03_lesson",
+      "caption": "But here's the truth: you can't lose a final you never reached.",
+      "vo": "But here's the truth. You can't lose a final you never reached!",
+      "start": 22.518,
+      "end": 25.688,
+      "duration": 3.17
+    },
+    {
+      "id": 9,
+      "scene": "T03_lesson",
+      "caption": "Most people never step onto the big stage, because they're scared to lose there.",
+      "vo": "Most people never step onto the big stage. Because they're scared to lose there.",
+      "start": 26.008,
+      "end": 29.867,
+      "duration": 3.859
+    },
+    {
+      "id": 10,
+      "scene": "T03_lesson",
+      "caption": "So today, go for the thing you think you're not ready for. Apply. Ask. Send it.",
+      "vo": "So today, go for the thing you think you're not ready for. Apply. Ask. Send it!",
+      "start": 30.187,
+      "end": 35.177,
+      "duration": 4.99
+    },
+    {
+      "id": 11,
+      "scene": "T04_close",
+      "caption": "What's your big stage? Comment below.",
+      "vo": "What's your big stage? Comment below!",
+      "start": 35.497,
+      "end": 37.568,
+      "duration": 2.072
+    },
+    {
+      "id": 12,
+      "scene": "T04_close",
+      "caption": "Remember: they lost the final\u2026",
+      "vo": "Remember. They lost the final...",
+      "start": 38.018,
+      "end": 39.839,
+      "duration": 1.821
+    }
+  ]
+}
