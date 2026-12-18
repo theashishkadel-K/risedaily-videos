@@ -492,3 +492,67 @@ class N17_Stage(Scene):         # line 9: a crowd stays at the bottom; one dot c
         self.play(MoveAlongPath(me, path), run_time=climb, rate_func=smooth)
         self.play(FadeIn(cone), Create(stage), me.animate.set_color(DSK["main"]).scale(1.3), run_time=0.4)
         hold(self, T, 0.6 + climb + 0.4)
+
+
+# ---------------- News 18 Dec 2026 — Wright brothers' first flight, 123rd anniversary ----------------
+# "Paper plane" palette (graphite · sunflower · cobalt). Numbers and diagrams only: no aircraft images.
+N18 = {"main": "#ffe14d", "two": "#4da3ff", "ink": "#f6f3ea", "soft": "#5a6470"}
+N18P = "n18_wright"
+
+
+class N18_Gap(Scene):           # line 2: a 50-year bar from 1901 to 1951 draws; then 1903 lands just 2 years in
+    def construct(self):
+        T = shot_len(N18P, 1)
+        axis = Line(LEFT * 3.6, RIGHT * 3.6, color=N18["soft"], stroke_width=6)
+        x = lambda yr: -3.6 + 7.2 * (yr - 1901) / 50
+        t0 = Text("1901", font=FONT, weight=BOLD, color=N18["ink"]).scale(0.62).next_to([x(1901), 0, 0], DOWN, buff=0.35)
+        t1 = Text("1951", font=FONT, weight=BOLD, color=N18["soft"]).scale(0.62).next_to([x(1951), 0, 0], DOWN, buff=0.35)
+        bar = Rectangle(width=7.2, height=0.5, stroke_width=0, fill_color=N18["soft"], fill_opacity=0.55).move_to([0, 0.75, 0])
+        lab = Text("50 YEARS?", font=FONT, weight=BOLD, color=N18["ink"]).scale(0.75).next_to(bar, UP, buff=0.3)
+        self.play(Create(axis), FadeIn(t0, shift=UP * 0.2), run_time=0.5)
+        self.play(GrowFromEdge(bar, LEFT), FadeIn(t1), FadeIn(lab, shift=UP * 0.2), run_time=1.3)
+        hit = Dot([x(1903), 0, 0], radius=0.2, color=N18["main"])
+        ring = Circle(radius=0.2, color=N18["main"], stroke_width=6).move_to(hit)
+        real = Rectangle(width=x(1903) - x(1901), height=0.5, stroke_width=0, fill_color=N18["main"], fill_opacity=1).align_to(bar, LEFT).move_to([(x(1901) + x(1903)) / 2, 0.75, 0])
+        t3 = Text("1903", font=FONT, weight=BOLD, color=N18["main"]).scale(0.75).next_to(hit, DOWN, buff=0.95)
+        self.play(GrowFromCenter(hit), FadeIn(real), FadeIn(t3, shift=UP * 0.2), run_time=0.45)
+        self.play(ring.animate.scale(4).set_stroke(opacity=0), run_time=0.6)
+        hold(self, T, 2.85)
+
+
+class N18_Flight(Scene):        # line 4: a dot lifts off a runway and travels a 120-foot ruler while a clock runs to 12 s
+    def construct(self):
+        T = shot_len(N18P, 3)
+        ground = Line(LEFT * 4, RIGHT * 4, color=N18["soft"], stroke_width=6).shift(DOWN * 1.6)
+        ticks = VGroup(*[Line(UP * 0.12, DOWN * 0.12, color=N18["soft"], stroke_width=4).move_to([-3.5 + 7 * i / 6, -1.6, 0]) for i in range(7)])
+        nums = VGroup(*[Text(str(20 * i), font=FONT, color=N18["soft"]).scale(0.42).next_to([-3.5 + 7 * i / 6, -1.6, 0], DOWN, buff=0.3) for i in range(7)])
+        ft = Text("FEET", font=FONT, weight=BOLD, color=N18["soft"]).scale(0.42).next_to(nums, DOWN, buff=0.25)
+        self.play(Create(ground), FadeIn(ticks, lag_ratio=0.1), FadeIn(nums, lag_ratio=0.1), FadeIn(ft), run_time=0.5)
+        sec = ValueTracker(0)
+        clock = always_redraw(lambda: Text(f"{sec.get_value():04.1f} s", font=FONT, weight=BOLD, color=N18["ink"]).scale(1.1).move_to([0, 2.6, 0]))
+        self.add(clock)
+        path = VMobject().set_points_smoothly([[-3.5, -1.45, 0], [-2.4, -0.7, 0], [-0.5, -0.25, 0], [1.6, -0.45, 0], [3.5, -1.45, 0]])
+        dot = Dot([-3.5, -1.45, 0], radius=0.18, color=N18["main"])
+        trail = TracedPath(dot.get_center, stroke_color=N18["main"], stroke_width=7)
+        self.add(trail, dot)
+        fly = max(0.8, T - 1.4)
+        self.play(MoveAlongPath(dot, path), sec.animate.set_value(12), run_time=fly, rate_func=linear)
+        mark = Text("120 FT", font=FONT, weight=BOLD, color=N18["main"]).scale(0.8).next_to([3.5, -1.45, 0], UP, buff=1.15).shift(LEFT * 0.7)
+        self.play(FadeIn(mark, scale=1.4), run_time=0.3)
+        hold(self, T, 0.8 + fly)
+
+
+class N18_Longest(Scene):       # line 7: flight one's 120-ft bar, then the longest flight's 852-ft bar shoots past it
+    def construct(self):
+        T = shot_len(N18P, 6)
+        L0 = -3.6
+        scale = 7.2 / 852
+        b1 = Rectangle(width=120 * scale, height=0.7, stroke_width=0, fill_color=N18["soft"], fill_opacity=1).move_to([L0 + 60 * scale, 0.9, 0])
+        l1 = Text("FLIGHT 1 · 120 FT", font=FONT, weight=BOLD, color=N18["ink"]).scale(0.5).next_to(b1, UP, buff=0.22).align_to(b1, LEFT)
+        b2 = Rectangle(width=7.2, height=0.7, stroke_width=0, fill_color=N18["main"], fill_opacity=1).move_to([L0 + 3.6, -0.9, 0])
+        l2 = Text("LONGEST · 852 FT", font=FONT, weight=BOLD, color=N18["main"]).scale(0.5).next_to(b2, UP, buff=0.22).align_to(b2, LEFT)
+        s2 = Text("59 SECONDS", font=FONT, weight=BOLD, color=N18["two"]).scale(0.62).next_to(b2, DOWN, buff=0.35).align_to(b2, RIGHT)
+        self.play(GrowFromEdge(b1, LEFT), FadeIn(l1), run_time=0.5)
+        self.play(GrowFromEdge(b2, LEFT), FadeIn(l2), run_time=max(0.8, T * 0.45), rate_func=rush_from)
+        self.play(FadeIn(s2, shift=LEFT * 0.3), run_time=0.35)
+        hold(self, T, 0.85 + max(0.8, T * 0.45))

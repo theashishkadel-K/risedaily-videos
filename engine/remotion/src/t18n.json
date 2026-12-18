@@ -1,0 +1,116 @@
+{
+  "total_duration": 39.288,
+  "lead_in": 0.12,
+  "tail_out": 1.6,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "He said humans wouldn't fly for fifty years!",
+      "vo": "He said humans wouldn't fly for fifty years!",
+      "start": 0.12,
+      "end": 2.321,
+      "duration": 2.201
+    },
+    {
+      "id": 2,
+      "scene": "T02_story",
+      "caption": "In 1901, Wilbur Wright believed it. Fifty years.",
+      "vo": "In nineteen oh one, Wilbur Wright believed it. Fifty years!",
+      "start": 2.821,
+      "end": 6.107,
+      "duration": 3.286
+    },
+    {
+      "id": 3,
+      "scene": "T02_story",
+      "caption": "Two years later, on December 17, 1903, his brother Orville flew.",
+      "vo": "Two years later, on December seventeenth, nineteen oh three, his brother Orville flew!",
+      "start": 6.428,
+      "end": 11.092,
+      "duration": 4.664
+    },
+    {
+      "id": 4,
+      "scene": "T02_story",
+      "caption": "Twelve seconds. A hundred and twenty feet.",
+      "vo": "Twelve seconds. A hundred and twenty feet.",
+      "start": 11.412,
+      "end": 13.803,
+      "duration": 2.392
+    },
+    {
+      "id": 5,
+      "scene": "T02_story",
+      "caption": "Two bicycle shop owners from Dayton, Ohio.",
+      "vo": "Two bicycle shop owners, from Dayton, Ohio!",
+      "start": 14.123,
+      "end": 16.691,
+      "duration": 2.568
+    },
+    {
+      "id": 6,
+      "scene": "T02_story",
+      "caption": "And they didn't stop. Four flights that day.",
+      "vo": "And they didn't stop. Four flights that day!",
+      "start": 17.011,
+      "end": 19.328,
+      "duration": 2.317
+    },
+    {
+      "id": 7,
+      "scene": "T02_story",
+      "caption": "The longest: 852 feet in 59 seconds!",
+      "vo": "The longest? Eight hundred fifty-two feet, in fifty-nine seconds!",
+      "start": 19.648,
+      "end": 23.392,
+      "duration": 3.744
+    },
+    {
+      "id": 8,
+      "scene": "T02_story",
+      "caption": "Yesterday was the 123rd anniversary.",
+      "vo": "Yesterday was the one hundred twenty-third anniversary.",
+      "start": 23.712,
+      "end": 26.432,
+      "duration": 2.72
+    },
+    {
+      "id": 9,
+      "scene": "T02_story",
+      "caption": "The truth is, your doubt is not a deadline.",
+      "vo": "The truth is, your doubt is not a deadline!",
+      "start": 26.752,
+      "end": 28.8,
+      "duration": 2.048
+    },
+    {
+      "id": 10,
+      "scene": "T02_story",
+      "caption": "Today, take your twelve seconds. One small try. Then go again.",
+      "vo": "Today, take your twelve seconds. One small try. Then go again!",
+      "start": 29.12,
+      "end": 32.952,
+      "duration": 3.832
+    },
+    {
+      "id": 11,
+      "scene": "T02_story",
+      "caption": "What's your first flight? Comment below.",
+      "vo": "What's your first flight? Comment below!",
+      "start": 33.272,
+      "end": 35.287,
+      "duration": 2.015
+    },
+    {
+      "id": 12,
+      "scene": "T02_story",
+      "caption": "Remember: he said fifty years...",
+      "vo": "Remember: he said fifty years...",
+      "start": 35.737,
+      "end": 37.688,
+      "duration": 1.951
+    }
+  ]
+}
