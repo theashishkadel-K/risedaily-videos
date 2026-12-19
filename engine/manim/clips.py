@@ -556,3 +556,66 @@ class N18_Longest(Scene):       # line 7: flight one's 120-ft bar, then the long
         self.play(GrowFromEdge(b2, LEFT), FadeIn(l2), run_time=max(0.8, T * 0.45), rate_func=rush_from)
         self.play(FadeIn(s2, shift=LEFT * 0.3), run_time=0.35)
         hold(self, T, 0.85 + max(0.8, T * 0.45))
+
+
+# ---- News 19 Dec 2026: Lauren Macuga wins the St. Moritz super-G in her 4th World Cup race back from a torn ACL ----
+N19P = "news20261219"
+N19 = {"main": "#ff3d3d", "two": "#8fdcff", "ink": "#f4f6fa", "soft": "#5a6272"}
+
+
+class N19_Out(Scene):           # line 4: a season of race blocks fills, then every block greys out under "MISSED"
+    def construct(self):
+        T = shot_len(N19P, 3)
+        blocks = VGroup(*[RoundedRectangle(corner_radius=0.08, width=0.95, height=0.95, stroke_color=N19["two"], stroke_width=4,
+                                           fill_color=N19["two"], fill_opacity=0.35) for _ in range(18)]).arrange_in_grid(rows=3, cols=6, buff=0.22).move_to([0, -0.2, 0])
+        lab = Text("THE OLYMPIC SEASON", font=FONT, weight=BOLD, color=N19["ink"]).scale(0.55).next_to(blocks, UP, buff=0.45)
+        self.play(FadeIn(lab, shift=UP * 0.2), LaggedStart(*[FadeIn(b, scale=0.6) for b in blocks], lag_ratio=0.06), run_time=0.8)
+        self.play(*[b.animate.set_fill(N19["soft"], 0.25).set_stroke(N19["soft"]) for b in blocks], run_time=0.45)
+        stamp = Text("MISSED", font=FONT, weight=BOLD, color=N19["main"]).scale(1.5)
+        box = SurroundingRectangle(stamp, color=N19["main"], buff=0.18, stroke_width=8)
+        st = VGroup(stamp, box).rotate(-0.18).move_to(blocks)
+        self.play(FadeIn(st, scale=1.6), run_time=0.3)
+        hold(self, T, 1.55)
+
+
+class N19_Races(Scene):         # line 5: four race gates down a slope; 1-3 stay grey, gate 4 lights up red
+    def construct(self):
+        T = shot_len(N19P, 4)
+        slope = Line([-3.8, 2.6, 0], [3.8, -2.6, 0], color=N19["soft"], stroke_width=6)
+        self.play(Create(slope), run_time=0.5)
+        pts = [slope.point_from_proportion(p) for p in (0.14, 0.38, 0.62, 0.86)]
+        gates, nums = VGroup(), VGroup()
+        for i, p in enumerate(pts):
+            g = VGroup(Line(p, p + UP * 0.9, stroke_width=8, color=N19["soft"]), Triangle(color=N19["soft"], fill_opacity=1).scale(0.22).rotate(-PI / 2).move_to(p + UP * 0.78 + RIGHT * 0.2))
+            gates.add(g)
+            nums.add(Text(f"RACE {i + 1}", font=FONT, weight=BOLD, color=N19["soft"]).scale(0.42).next_to(p, DOWN + LEFT * 0.2, buff=0.35))
+        step = max(0.35, (T - 2.2) / 4)
+        for g, n in zip(gates[:3], nums[:3]):
+            self.play(FadeIn(g, shift=DOWN * 0.2), FadeIn(n), run_time=step)
+        g4, n4 = gates[3], nums[3]
+        g4.set_color(N19["main"]); n4.set_color(N19["main"])
+        self.play(FadeIn(g4, scale=1.5), FadeIn(n4.scale(1.5), shift=UP * 0.2), run_time=step)
+        ring = Circle(radius=0.3, color=N19["main"], stroke_width=8).move_to(pts[3] + UP * 0.45)
+        self.play(ring.animate.scale(4).set_stroke(opacity=0), run_time=0.6)
+        hold(self, T, 1.1 + 4 * step)
+
+
+class N19_Margin(Scene):        # line 6: two finish lines 0.35 s apart; the 1st-place mark lands first, a bracket shows the gap
+    def construct(self):
+        T = shot_len(N19P, 5)
+        axis = Line(LEFT * 3.8, RIGHT * 3.8, color=N19["soft"], stroke_width=5).shift(DOWN * 0.3)
+        ticks = VGroup(*[Line(UP * 0.12, DOWN * 0.12, color=N19["soft"], stroke_width=4).move_to([-3.4 + 6.8 * i / 7, -0.3, 0]) for i in range(8)])
+        nums = VGroup(*[Text(f"{0.05 * i:.2f}", font=FONT, color=N19["soft"]).scale(0.36).next_to([-3.4 + 6.8 * i / 7, -0.3, 0], DOWN, buff=0.28) for i in range(8)])
+        sec = Text("SECONDS BEHIND THE WINNER", font=FONT, weight=BOLD, color=N19["soft"]).scale(0.36).next_to(nums, DOWN, buff=0.3)
+        self.play(Create(axis), FadeIn(ticks, lag_ratio=0.1), FadeIn(nums, lag_ratio=0.1), FadeIn(sec), run_time=0.5)
+        x0, x1 = -3.4, -3.4 + 6.8 * 7 / 7
+        m1 = Line([x0, -0.3, 0], [x0, 1.6, 0], color=N19["main"], stroke_width=12)
+        t1 = Text("1ST", font=FONT, weight=BOLD, color=N19["main"]).scale(0.8).next_to(m1, UP, buff=0.2)
+        self.play(Create(m1), FadeIn(t1, shift=DOWN * 0.2), run_time=0.4)
+        m2 = Line([x1, -0.3, 0], [x1, 1.6, 0], color=N19["two"], stroke_width=8)
+        t2 = Text("2ND", font=FONT, weight=BOLD, color=N19["two"]).scale(0.8).next_to(m2, UP, buff=0.2)
+        self.play(Create(m2), FadeIn(t2, shift=DOWN * 0.2), run_time=0.4)
+        br = BraceBetweenPoints([x0, 2.4, 0], [x1, 2.4, 0], direction=UP, color=N19["ink"])
+        gap = Text("0.35 s", font=FONT, weight=BOLD, color=N19["ink"]).scale(1.1).next_to(br, UP, buff=0.25)
+        self.play(GrowFromCenter(br), FadeIn(gap, scale=1.4), run_time=0.45)
+        hold(self, T, 1.75)
