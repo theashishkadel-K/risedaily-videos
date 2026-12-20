@@ -1,0 +1,107 @@
+{
+  "total_duration": 41.002,
+  "lead_in": 0.12,
+  "tail_out": 1.6,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_hook",
+      "caption": "Down 0\u20132. Against a team that had won 20 games in a row.",
+      "vo": "Down zero to two! Against a team that had won twenty games in a row!",
+      "start": 0.12,
+      "end": 4.049,
+      "duration": 3.929
+    },
+    {
+      "id": 2,
+      "scene": "T02_story",
+      "caption": "Sunday. The Dota 2 DreamLeague final. Team Liquid versus Team Yandex.",
+      "vo": "Sunday. The Dota two Dream League final. Team Liquid, versus Team Yandex.",
+      "start": 4.549,
+      "end": 9.174,
+      "duration": 4.625
+    },
+    {
+      "id": 3,
+      "scene": "T02_story",
+      "caption": "Yandex had already beaten Liquid twice in this event. Both times, 2\u20130.",
+      "vo": "Yandex had already beaten Liquid twice in this event. Both times, two to zero!",
+      "start": 9.494,
+      "end": 13.745,
+      "duration": 4.251
+    },
+    {
+      "id": 4,
+      "scene": "T02_story",
+      "caption": "Then they won the first two games of the final. One more, and it's over.",
+      "vo": "Then they won the first two games of the final. One more, and it's over.",
+      "start": 14.065,
+      "end": 17.582,
+      "duration": 3.517
+    },
+    {
+      "id": 5,
+      "scene": "T02_story",
+      "caption": "Liquid won game three.",
+      "vo": "Liquid won game three!",
+      "start": 17.902,
+      "end": 19.097,
+      "duration": 1.194
+    },
+    {
+      "id": 6,
+      "scene": "T02_story",
+      "caption": "Then game four. Then game five.",
+      "vo": "Then game four! Then game five!",
+      "start": 19.417,
+      "end": 21.538,
+      "duration": 2.122
+    },
+    {
+      "id": 7,
+      "scene": "T02_story",
+      "caption": "3\u20132. The streak was broken. Liquid were champions.",
+      "vo": "Three to two! The streak was broken! Liquid were champions!",
+      "start": 21.858,
+      "end": 25.37,
+      "duration": 3.511
+    },
+    {
+      "id": 8,
+      "scene": "T03_lesson",
+      "caption": "Here's the truth. Losing the first rounds is not losing the match.",
+      "vo": "Here's the truth. Losing the first rounds is not losing the match.",
+      "start": 25.69,
+      "end": 29.298,
+      "duration": 3.609
+    },
+    {
+      "id": 9,
+      "scene": "T03_lesson",
+      "caption": "Today, go back to the one thing that beat you. One more try.",
+      "vo": "Today, go back to the one thing that beat you. One more try!",
+      "start": 29.618,
+      "end": 32.859,
+      "duration": 3.24
+    },
+    {
+      "id": 10,
+      "scene": "T03_lesson",
+      "caption": "What's your 0\u20132 right now? Comment below.",
+      "vo": "What's your zero to two right now? Comment below.",
+      "start": 33.179,
+      "end": 35.716,
+      "duration": 2.537
+    },
+    {
+      "id": 11,
+      "scene": "T03_lesson",
+      "caption": "Because every comeback starts right here. Down 0\u20132.",
+      "vo": "Because every comeback starts right here. Down zero to two!",
+      "start": 36.166,
+      "end": 39.402,
+      "duration": 3.236
+    }
+  ]
+}

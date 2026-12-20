@@ -1,0 +1,98 @@
+{
+  "total_duration": 43.268,
+  "lead_in": 0.12,
+  "tail_out": 1.6,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "t1",
+      "caption": "Three times, Everest said no to her. She kept coming back!",
+      "vo": "Three times, Everest said no to her. She kept coming back!",
+      "start": 0.12,
+      "end": 3.178,
+      "duration": 3.058
+    },
+    {
+      "id": 2,
+      "scene": "t1",
+      "caption": "Pasang Lhamu Sherpa grew up in Solukhumbu, Nepal, with no formal schooling.",
+      "vo": "Pasang Lhamu Sherpa grew up in Solukhumbu, Nepal, with no formal schooling.",
+      "start": 3.678,
+      "end": 8.278,
+      "duration": 4.6
+    },
+    {
+      "id": 3,
+      "scene": "t1",
+      "caption": "Nineteen ninety: turned back at around eight thousand metres.",
+      "vo": "Nineteen ninety: turned back at around eight thousand metres.",
+      "start": 8.598,
+      "end": 11.908,
+      "duration": 3.31
+    },
+    {
+      "id": 4,
+      "scene": "t1",
+      "caption": "Nineteen ninety-one: she led her own all-Nepali team. Wind stopped her about a hundred metres from the top!",
+      "vo": "Nineteen ninety-one: she led her own all-Nepali team. Wind stopped her about a hundred metres from the top!",
+      "start": 12.228,
+      "end": 18.103,
+      "duration": 5.875
+    },
+    {
+      "id": 5,
+      "scene": "t1",
+      "caption": "Another attempt. Another no.",
+      "vo": "Another attempt. Another no.",
+      "start": 18.423,
+      "end": 20.184,
+      "duration": 1.761
+    },
+    {
+      "id": 6,
+      "scene": "t1",
+      "caption": "April twenty-second, nineteen ninety-three: she stood on the summit. The first Nepali woman on top of Everest!",
+      "vo": "April twenty-second, nineteen ninety-three: she stood on the summit. The first Nepali woman on top of Everest!",
+      "start": 20.504,
+      "end": 26.702,
+      "duration": 6.197
+    },
+    {
+      "id": 7,
+      "scene": "t1",
+      "caption": "A storm hit on the way down, and she did not come home.",
+      "vo": "A storm hit on the way down, and she did not come home.",
+      "start": 27.022,
+      "end": 29.832,
+      "duration": 2.81
+    },
+    {
+      "id": 8,
+      "scene": "t1",
+      "caption": "Today Nepal honours her: a stamp, a statue, a highway, a peak. Even a Moon crater carries her name!",
+      "vo": "Today Nepal honours her: a stamp, a statue, a highway, a peak. Even a Moon crater carries her name!",
+      "start": 30.152,
+      "end": 35.517,
+      "duration": 5.366
+    },
+    {
+      "id": 9,
+      "scene": "t1",
+      "caption": "Three nos. One yes. And that yes made history.",
+      "vo": "Three nos. One yes. And that yes made history.",
+      "start": 35.837,
+      "end": 38.859,
+      "duration": 3.022
+    },
+    {
+      "id": 10,
+      "scene": "t1",
+      "caption": "What's your Everest right now? Tell me below!",
+      "vo": "What's your Everest right now? Tell me below!",
+      "start": 39.309,
+      "end": 41.668,
+      "duration": 2.359
+    }
+  ]
+}

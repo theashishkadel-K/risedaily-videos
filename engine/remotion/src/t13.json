@@ -1,0 +1,98 @@
+{
+  "total_duration": 35.675,
+  "lead_in": 0.12,
+  "tail_out": 1.6,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "t1",
+      "caption": "Want to be happier tonight? The Dalai Lama answered it in one line!",
+      "vo": "Want to be happier tonight? The Dalai Lama answered it in one line!",
+      "start": 0.12,
+      "end": 3.599,
+      "duration": 3.479
+    },
+    {
+      "id": 2,
+      "scene": "t1",
+      "caption": "\"If you want others to be happy, practice compassion.\"",
+      "vo": "If you want others to be happy, practice compassion.",
+      "start": 4.099,
+      "end": 6.564,
+      "duration": 2.465
+    },
+    {
+      "id": 3,
+      "scene": "t1",
+      "caption": "\"If you want to be happy, practice compassion.\"",
+      "vo": "If you want to be happy, practice compassion.",
+      "start": 6.884,
+      "end": 9.054,
+      "duration": 2.17
+    },
+    {
+      "id": 4,
+      "scene": "t1",
+      "caption": "Same answer. Twice! That's the whole point.",
+      "vo": "Same answer. Twice! That's the whole point.",
+      "start": 9.374,
+      "end": 12.129,
+      "duration": 2.755
+    },
+    {
+      "id": 5,
+      "scene": "t1",
+      "caption": "Your happiness and theirs are not two separate roads. It's one road!",
+      "vo": "Your happiness and theirs are not two separate roads. It's one road!",
+      "start": 12.449,
+      "end": 16.119,
+      "duration": 3.67
+    },
+    {
+      "id": 6,
+      "scene": "t1",
+      "caption": "And compassion is not weakness. It's a skill. Skills get trained!",
+      "vo": "And compassion is not weakness. It's a skill. Skills get trained!",
+      "start": 16.439,
+      "end": 20.29,
+      "duration": 3.851
+    },
+    {
+      "id": 7,
+      "scene": "t1",
+      "caption": "So today, one rep: one kind act, for one person, expecting nothing back.",
+      "vo": "So today, one rep: one kind act, for one person, expecting nothing back.",
+      "start": 20.61,
+      "end": 24.9,
+      "duration": 4.29
+    },
+    {
+      "id": 8,
+      "scene": "t1",
+      "caption": "Text the friend who's struggling. Thank the person nobody thanks.",
+      "vo": "Text the friend who's struggling. Thank the person nobody thanks.",
+      "start": 25.22,
+      "end": 28.385,
+      "duration": 3.166
+    },
+    {
+      "id": 9,
+      "scene": "t1",
+      "caption": "Want to be happier tonight? Start with someone else!",
+      "vo": "Want to be happier tonight? Start with someone else!",
+      "start": 28.705,
+      "end": 31.204,
+      "duration": 2.499
+    },
+    {
+      "id": 10,
+      "scene": "t1",
+      "caption": "Who will you help today? Comment one name below!",
+      "vo": "Who will you help today? Comment one name below!",
+      "start": 31.654,
+      "end": 34.075,
+      "duration": 2.421
+    }
+  ]
+}

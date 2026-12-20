@@ -1,0 +1,89 @@
+{
+  "total_duration": 40.329,
+  "lead_in": 0.12,
+  "tail_out": 1.6,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "t1",
+      "caption": "Forget twenty-one days! That habit number is a myth.",
+      "vo": "Forget twenty-one days! That habit number is a myth.",
+      "start": 0.12,
+      "end": 3.008,
+      "duration": 2.888
+    },
+    {
+      "id": 2,
+      "scene": "t1",
+      "caption": "In a UCL study, people repeated one small daily habit. The median time to make it automatic? Sixty-six days!",
+      "vo": "In a U-C-L study, people repeated one small daily habit. The median time to make it automatic? Sixty-six days!",
+      "start": 3.508,
+      "end": 10.624,
+      "duration": 7.116
+    },
+    {
+      "id": 3,
+      "scene": "t1",
+      "caption": "Estimates ranged from eighteen days to two hundred fifty-four.",
+      "vo": "Estimates ranged from eighteen days to two hundred fifty-four.",
+      "start": 10.944,
+      "end": 14.299,
+      "duration": 3.354
+    },
+    {
+      "id": 4,
+      "scene": "t1",
+      "caption": "And missing one day? It didn't really change the result!",
+      "vo": "And missing one day? It didn't really change the result!",
+      "start": 14.619,
+      "end": 17.345,
+      "duration": 2.726
+    },
+    {
+      "id": 5,
+      "scene": "t1",
+      "caption": "So make your ritual tiny, and tie it to something you already do.",
+      "vo": "So make your ritual tiny, and tie it to something you already do.",
+      "start": 17.665,
+      "end": 21.274,
+      "duration": 3.609
+    },
+    {
+      "id": 6,
+      "scene": "t1",
+      "caption": "BJ Fogg calls it a recipe: After I do this, I will do that.",
+      "vo": "B J Fogg calls it a recipe: After I do this, I will do that.",
+      "start": 21.594,
+      "end": 25.18,
+      "duration": 3.587
+    },
+    {
+      "id": 7,
+      "scene": "t1",
+      "caption": "After I brush my teeth, I read one page. After coffee, I write one line.",
+      "vo": "After I brush my teeth, I read one page. After coffee, I write one line.",
+      "start": 25.5,
+      "end": 29.709,
+      "duration": 4.209
+    },
+    {
+      "id": 8,
+      "scene": "t1",
+      "caption": "Small. Daily. Boring. That's how it sticks!",
+      "vo": "Small. Daily. Boring. That's how it sticks!",
+      "start": 30.029,
+      "end": 33.283,
+      "duration": 3.253
+    },
+    {
+      "id": 9,
+      "scene": "t1",
+      "caption": "Forget twenty-one days. Give it sixty-six! What's your daily ritual? Comment below!",
+      "vo": "Forget twenty-one days. Give it sixty-six! What's your daily ritual? Comment below!",
+      "start": 33.733,
+      "end": 38.729,
+      "duration": 4.997
+    }
+  ]
+}

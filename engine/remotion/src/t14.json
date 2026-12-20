@@ -1,0 +1,98 @@
+{
+  "total_duration": 39.892,
+  "lead_in": 0.12,
+  "tail_out": 1.6,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "t1",
+      "caption": "You failed? Good! Now read the data.",
+      "vo": "You failed? Good! Now read the data.",
+      "start": 0.12,
+      "end": 2.674,
+      "duration": 2.554
+    },
+    {
+      "id": 2,
+      "scene": "t1",
+      "caption": "Here's the trap: we learn less from our own failures.",
+      "vo": "Here's the trap: we learn less from our own failures.",
+      "start": 3.174,
+      "end": 5.918,
+      "duration": 2.744
+    },
+    {
+      "id": 3,
+      "scene": "t1",
+      "caption": "A twenty nineteen study found people learn less from failure feedback than from success. It stings the ego, so we tune out!",
+      "vo": "A twenty nineteen study found people learn less from failure feedback than from success. It stings the ego, so we tune out!",
+      "start": 6.238,
+      "end": 12.912,
+      "duration": 6.674
+    },
+    {
+      "id": 4,
+      "scene": "t1",
+      "caption": "Spanx founder Sara Blakely grew up with one dinner question.",
+      "vo": "Spanx founder Sara Blakely grew up with one dinner question.",
+      "start": 13.232,
+      "end": 16.288,
+      "duration": 3.056
+    },
+    {
+      "id": 5,
+      "scene": "t1",
+      "caption": "Her dad asked: \"What did you guys fail at this week?\"",
+      "vo": "Her dad asked: What did you guys fail at this week?",
+      "start": 16.608,
+      "end": 19.272,
+      "duration": 2.664
+    },
+    {
+      "id": 6,
+      "scene": "t1",
+      "caption": "For her, failure became about not trying. Not the outcome!",
+      "vo": "For her, failure became about not trying. Not the outcome!",
+      "start": 19.592,
+      "end": 22.917,
+      "duration": 3.325
+    },
+    {
+      "id": 7,
+      "scene": "t1",
+      "caption": "So treat every fail like a lab result. What happened? Why? What changes next time?",
+      "vo": "So treat every fail like a lab result. What happened? Why? What changes next time?",
+      "start": 23.237,
+      "end": 28.481,
+      "duration": 5.244
+    },
+    {
+      "id": 8,
+      "scene": "t1",
+      "caption": "Tonight, write one fail and one lesson. Two lines. That's it!",
+      "vo": "Tonight, write one fail and one lesson. Two lines. That's it!",
+      "start": 28.801,
+      "end": 32.51,
+      "duration": 3.71
+    },
+    {
+      "id": 9,
+      "scene": "t1",
+      "caption": "You failed? Good! Now read the data.",
+      "vo": "You failed? Good! Now read the data.",
+      "start": 32.83,
+      "end": 35.384,
+      "duration": 2.554
+    },
+    {
+      "id": 10,
+      "scene": "t1",
+      "caption": "What did you fail at this week? Comment it below!",
+      "vo": "What did you fail at this week? Comment it below!",
+      "start": 35.834,
+      "end": 38.292,
+      "duration": 2.458
+    }
+  ]
+}

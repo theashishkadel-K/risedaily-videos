@@ -1,0 +1,107 @@
+{
+  "total_duration": 38.613,
+  "lead_in": 0.12,
+  "tail_out": 1.6,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "t1",
+      "caption": "Torn knee. Missed the Olympics. Four races later, she won!",
+      "vo": "Torn knee. Missed the Olympics. Four races later, she won!",
+      "start": 0.12,
+      "end": 3.623,
+      "duration": 3.503
+    },
+    {
+      "id": 2,
+      "scene": "t1",
+      "caption": "Lauren Macuga. American ski racer. 24 years old.",
+      "vo": "Lauren Macuga. American ski racer. Twenty-four years old.",
+      "start": 4.123,
+      "end": 7.812,
+      "duration": 3.689
+    },
+    {
+      "id": 3,
+      "scene": "t1",
+      "caption": "Just over a year ago, she tore the ACL in her right knee, in training.",
+      "vo": "Just over a year ago, she tore the A-C-L in her right knee, in training.",
+      "start": 8.132,
+      "end": 12.078,
+      "duration": 3.946
+    },
+    {
+      "id": 4,
+      "scene": "t1",
+      "caption": "It cost her the entire Olympic season!",
+      "vo": "It cost her the entire Olympic season!",
+      "start": 12.398,
+      "end": 14.333,
+      "duration": 1.935
+    },
+    {
+      "id": 5,
+      "scene": "t2",
+      "caption": "Friday. St. Moritz, Switzerland. Only her fourth World Cup race back.",
+      "vo": "Friday. Saint Moritz, Switzerland. Only her fourth World Cup race back.",
+      "start": 14.653,
+      "end": 18.813,
+      "duration": 4.16
+    },
+    {
+      "id": 6,
+      "scene": "t2",
+      "caption": "She won the super-G by 0.35 seconds!",
+      "vo": "She won the super-G by thirty-five hundredths of a second!",
+      "start": 19.133,
+      "end": 22.156,
+      "duration": 3.023
+    },
+    {
+      "id": 7,
+      "scene": "t2",
+      "caption": "The second World Cup win of her career.",
+      "vo": "The second World Cup win of her career.",
+      "start": 22.476,
+      "end": 24.283,
+      "duration": 1.807
+    },
+    {
+      "id": 8,
+      "scene": "t3",
+      "caption": "The truth is: a setback is not the end of your story!",
+      "vo": "The truth is: a setback is not the end of your story!",
+      "start": 24.603,
+      "end": 27.48,
+      "duration": 2.877
+    },
+    {
+      "id": 9,
+      "scene": "t3",
+      "caption": "Today, do one small rep toward your comeback. Then show up again tomorrow.",
+      "vo": "Today, do one small rep toward your comeback. Then show up again tomorrow.",
+      "start": 27.8,
+      "end": 31.601,
+      "duration": 3.801
+    },
+    {
+      "id": 10,
+      "scene": "t3",
+      "caption": "What's your comeback? Comment below!",
+      "vo": "What's your comeback? Comment below!",
+      "start": 31.921,
+      "end": 33.843,
+      "duration": 1.922
+    },
+    {
+      "id": 11,
+      "scene": "t3",
+      "caption": "Remember: torn knee. Missed the Olympics...",
+      "vo": "Remember: torn knee. Missed the Olympics.",
+      "start": 34.293,
+      "end": 37.013,
+      "duration": 2.72
+    }
+  ]
+}

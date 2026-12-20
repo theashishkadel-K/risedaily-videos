@@ -1,0 +1,107 @@
+{
+  "total_duration": 35.644,
+  "lead_in": 0.12,
+  "tail_out": 1.6,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "t1",
+      "caption": "Your messy desk is fighting for your attention!",
+      "vo": "Your messy desk is fighting for your attention!",
+      "start": 0.12,
+      "end": 2.175,
+      "duration": 2.055
+    },
+    {
+      "id": 2,
+      "scene": "t1",
+      "caption": "In a twenty eleven Princeton brain-scan study, the shapes in view competed for attention.",
+      "vo": "In a twenty eleven Princeton brain-scan study, the shapes in view competed for attention.",
+      "start": 2.675,
+      "end": 7.675,
+      "duration": 5.0
+    },
+    {
+      "id": 3,
+      "scene": "t1",
+      "caption": "When the shapes were organised, focusing got easier!",
+      "vo": "When the shapes were organised, focusing got easier!",
+      "start": 7.995,
+      "end": 10.711,
+      "duration": 2.716
+    },
+    {
+      "id": 4,
+      "scene": "t1",
+      "caption": "So you don't need a perfect room. You need one clear surface!",
+      "vo": "So you don't need a perfect room. You need one clear surface!",
+      "start": 11.031,
+      "end": 14.085,
+      "duration": 3.054
+    },
+    {
+      "id": 5,
+      "scene": "t1",
+      "caption": "Give it five minutes. That's all.",
+      "vo": "Give it five minutes. That's all.",
+      "start": 14.405,
+      "end": 16.191,
+      "duration": 1.785
+    },
+    {
+      "id": 6,
+      "scene": "t1",
+      "caption": "Clear everything off. Put back only what this task needs.",
+      "vo": "Clear everything off. Put back only what this task needs.",
+      "start": 16.511,
+      "end": 19.486,
+      "duration": 2.975
+    },
+    {
+      "id": 7,
+      "scene": "t1",
+      "caption": "Book. Pen. Water. Done!",
+      "vo": "Book. Pen. Water. Done!",
+      "start": 19.806,
+      "end": 22.379,
+      "duration": 2.573
+    },
+    {
+      "id": 8,
+      "scene": "t1",
+      "caption": "Your phone? Out of sight. Out of the fight.",
+      "vo": "Your phone? Out of sight. Out of the fight.",
+      "start": 22.699,
+      "end": 25.24,
+      "duration": 2.541
+    },
+    {
+      "id": 9,
+      "scene": "t1",
+      "caption": "Clear space. Clear head. Now start!",
+      "vo": "Clear space. Clear head. Now start!",
+      "start": 25.56,
+      "end": 28.124,
+      "duration": 2.565
+    },
+    {
+      "id": 10,
+      "scene": "t1",
+      "caption": "Your desk is fighting for your attention. Win the fight!",
+      "vo": "Your desk is fighting for your attention. Win the fight!",
+      "start": 28.444,
+      "end": 31.141,
+      "duration": 2.697
+    },
+    {
+      "id": 11,
+      "scene": "t1",
+      "caption": "What's on your desk right now? Comment it below!",
+      "vo": "What's on your desk right now? Comment it below!",
+      "start": 31.591,
+      "end": 34.044,
+      "duration": 2.452
+    }
+  ]
+}

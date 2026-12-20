@@ -1,0 +1,98 @@
+{
+  "total_duration": 35.577,
+  "lead_in": 0.12,
+  "tail_out": 1.6,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "t1",
+      "caption": "Want to be great? Kobe Bryant named the price!",
+      "vo": "Want to be great? Kobe Bryant named the price!",
+      "start": 0.12,
+      "end": 2.584,
+      "duration": 2.464
+    },
+    {
+      "id": 2,
+      "scene": "t1",
+      "caption": "\"If you want to be great in a particular area, you have to obsess over it.\"",
+      "vo": "If you want to be great in a particular area, you have to obsess over it.",
+      "start": 3.084,
+      "end": 6.813,
+      "duration": 3.728
+    },
+    {
+      "id": 3,
+      "scene": "t1",
+      "caption": "Kobe Bryant. The Mamba Mentality, twenty eighteen.",
+      "vo": "Kobe Bryant. The Mamba Mentality, twenty eighteen.",
+      "start": 7.133,
+      "end": 10.094,
+      "duration": 2.961
+    },
+    {
+      "id": 4,
+      "scene": "t1",
+      "caption": "Not great at everything. One area!",
+      "vo": "Not great at everything. One area!",
+      "start": 10.414,
+      "end": 12.504,
+      "duration": 2.09
+    },
+    {
+      "id": 5,
+      "scene": "t1",
+      "caption": "Obsess doesn't mean no sleep. It means caring about the details nobody else sees.",
+      "vo": "Obsess doesn't mean no sleep. It means caring about the details nobody else sees.",
+      "start": 12.824,
+      "end": 17.214,
+      "duration": 4.391
+    },
+    {
+      "id": 6,
+      "scene": "t1",
+      "caption": "Pick it. Study it. Practice it. Review it. Then again!",
+      "vo": "Pick it. Study it. Practice it. Review it. Then again!",
+      "start": 17.534,
+      "end": 21.721,
+      "duration": 4.187
+    },
+    {
+      "id": 7,
+      "scene": "t1",
+      "caption": "Today: choose one skill and give it thirty focused minutes.",
+      "vo": "Today: choose one skill and give it thirty focused minutes.",
+      "start": 22.041,
+      "end": 25.362,
+      "duration": 3.321
+    },
+    {
+      "id": 8,
+      "scene": "t1",
+      "caption": "Then write down one detail you got better at.",
+      "vo": "Then write down one detail you got better at.",
+      "start": 25.682,
+      "end": 27.892,
+      "duration": 2.209
+    },
+    {
+      "id": 9,
+      "scene": "t1",
+      "caption": "Want to be great? Pay the price. Obsess over one thing!",
+      "vo": "Want to be great? Pay the price. Obsess over one thing!",
+      "start": 28.212,
+      "end": 31.494,
+      "duration": 3.282
+    },
+    {
+      "id": 10,
+      "scene": "t1",
+      "caption": "What's your one area? Comment it below!",
+      "vo": "What's your one area? Comment it below!",
+      "start": 31.944,
+      "end": 33.977,
+      "duration": 2.033
+    }
+  ]
+}

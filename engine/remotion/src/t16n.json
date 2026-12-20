@@ -1,0 +1,107 @@
+{
+  "total_duration": 40.39,
+  "lead_in": 0.12,
+  "tail_out": 1.6,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "t1",
+      "caption": "85 minutes. Still 0-0.",
+      "vo": "Eighty-five minutes! Still zero, zero!",
+      "start": 0.12,
+      "end": 2.324,
+      "duration": 2.204
+    },
+    {
+      "id": 2,
+      "scene": "t1",
+      "caption": "Monday night: the NCAA men's soccer final. Oregon State versus Marshall.",
+      "vo": "Monday night! The N C double A men's soccer final! Oregon State, versus Marshall!",
+      "start": 2.824,
+      "end": 7.745,
+      "duration": 4.921
+    },
+    {
+      "id": 3,
+      "scene": "t1",
+      "caption": "Oregon State had never won a national title. Never.",
+      "vo": "Oregon State had never won a national title. Never!",
+      "start": 8.065,
+      "end": 11.127,
+      "duration": 3.062
+    },
+    {
+      "id": 4,
+      "scene": "t1",
+      "caption": "Three days earlier, they beat the top seed, SMU, on penalties.",
+      "vo": "Three days earlier, they beat the top seed, S M U, on penalties!",
+      "start": 11.447,
+      "end": 14.926,
+      "duration": 3.479
+    },
+    {
+      "id": 5,
+      "scene": "t1",
+      "caption": "Now it's 0-0. 85th minute.",
+      "vo": "Now it's zero, zero! Eighty-fifth minute!",
+      "start": 15.246,
+      "end": 17.421,
+      "duration": 2.175
+    },
+    {
+      "id": 6,
+      "scene": "t2",
+      "caption": "Aidan Marquez takes the ball. He runs. Past defender after defender. Goal!",
+      "vo": "Aidan Marquez takes the ball. He runs! Past defender, after defender! Goal!",
+      "start": 17.741,
+      "end": 22.638,
+      "duration": 4.897
+    },
+    {
+      "id": 7,
+      "scene": "t2",
+      "caption": "1-0. Their first national championship. Ever.",
+      "vo": "One, nil! Their first national championship. Ever!",
+      "start": 22.958,
+      "end": 26.127,
+      "duration": 3.169
+    },
+    {
+      "id": 8,
+      "scene": "t2",
+      "caption": "Here's the truth: your last five minutes still count.",
+      "vo": "Here's the truth! Your last five minutes still count!",
+      "start": 26.447,
+      "end": 29.074,
+      "duration": 2.627
+    },
+    {
+      "id": 9,
+      "scene": "t2",
+      "caption": "Today, give the last five minutes everything. One more rep. One more page.",
+      "vo": "Today, give the last five minutes everything! One more rep! One more page!",
+      "start": 29.394,
+      "end": 33.718,
+      "duration": 4.323
+    },
+    {
+      "id": 10,
+      "scene": "t2",
+      "caption": "What will you do with your last five minutes? Comment below.",
+      "vo": "What will you do with your last five minutes? Comment below!",
+      "start": 34.038,
+      "end": 36.907,
+      "duration": 2.869
+    },
+    {
+      "id": 11,
+      "scene": "t2",
+      "caption": "Remember, the winner came after...",
+      "vo": "Remember, the winner came after...",
+      "start": 37.357,
+      "end": 38.79,
+      "duration": 1.433
+    }
+  ]
+}
