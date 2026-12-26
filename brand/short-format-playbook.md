@@ -21,12 +21,13 @@ This is a one-week test. Videos still need the owner's approval, as always.
 
 ## Voice
 Pending the owner's choice between the samples sent on 26 Dec 2026. Until they choose, "Hype 3" stays the approved voice.
+Exception: Day 20 uses Voice 1 (am_onyx 0.7 + am_fenrir 0.3, speed 0.97), as in the preview the owner approved.
 
 ## How to judge it (after Day 26)
 Compare with Days 13–19 on: YouTube views, Instagram average watch time as a share of video length, shares and saves.
 Keep the format only if it wins on most of these.
 
-## Draft scripts (spoken words; owner has not approved them yet)
+## Draft scripts (spoken words; Day 20 approved by the owner on 26 Dec 2026, the rest not yet)
 **Day 20, Shakespeare — title "Your Biggest Traitor"**
 There's a traitor in your life. It sounds exactly like you. Shakespeare named it. "Our doubts are traitors." You don't lose because you failed. You lose because you never tried.
 Source: Measure for Measure, Act 1, Scene 4.
