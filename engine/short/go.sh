@@ -1,0 +1,1 @@
+d=$1; rm -rf f$d; node r.js $d && ffmpeg -v error -y -framerate 30 -i f$d/%04d.jpg -i n$d.m4a -c:v libx264 -preset veryfast -crf 19 -pix_fmt yuv420p -c:a copy -movflags +faststart "Day $d Preview.mp4" && ffmpeg -v error -y -i "Day $d Preview.mp4" -vf "fps=0.75,scale=270:-1,tile=10x1" -frames:v 1 c$d.png

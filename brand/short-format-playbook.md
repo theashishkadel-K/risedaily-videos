@@ -40,7 +40,7 @@ He was eighteen. His father died in the night. The next day, his team needed him
 Source: https://www.espncricinfo.com/story/kohli-overcomes-personal-tragedy-608921 (age, night before, 90). Handle with respect; no dramatised grief.
 
 **Day 23, Vince Lombardi — title "Wanting To Win"**
-You've been misquoting Vince Lombardi. "Winning isn't everything, it's the only thing"? Another coach said it first. In 1962, Lombardi said this: "Winning isn't everything, but wanting to win is." So, how badly do you want it?
+Vince Lombardi's most famous line wasn't his. "Winning isn't everything, it's the only thing"? Another coach said it first. In 1962, Lombardi said this: "Winning isn't everything, but wanting to win is." So, how badly do you want it?
 Source: https://quoteinvestigator.com/2017/03/13/winning/ (Red Sanders, 1948; Lombardi in Esquire, Nov 1962). Lombardi probably used the famous version too, so never say he didn't.
 
 **Day 24, rest — title "You're Not Lazy"**

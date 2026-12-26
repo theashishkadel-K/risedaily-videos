@@ -1,0 +1,3 @@
+const{chromium}=require('playwright'),fs=require('fs');(async()=>{const d=process.argv[2],o=JSON.parse(fs.readFileSync(`t${d}.json`));const b=await chromium.launch(),p=await b.newPage({viewport:{width:1080,height:1920}});p.on('pageerror',e=>{console.error(e);process.exit(1)});await p.goto('file://'+process.cwd()+'/p.html');
+await p.evaluate(async([d,o])=>{init(+d,o);await document.fonts.load('50px F'+d)},[d,o]);fs.mkdirSync('f'+d,{recursive:true});
+const N=Math.floor(o.dur*30);for(let i=0;i<N;i++){await p.evaluate(t=>draw(t),i/30);await p.screenshot({path:`f${d}/${String(i).padStart(4,'0')}.jpg`,type:'jpeg',quality:93})}await b.close();console.log(d,N)})()
