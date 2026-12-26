@@ -37,6 +37,9 @@
 - **Credentials / track record:** Every video has a fact-note list with source links (kept in the content calendar / repo).
 - **Usage rights note:** Design-only visuals (code-drawn); no third-party photos unless the owner supplies cleared ones. Background music only royalty-free.
 
+## Current format test
+- **Days 20–26 (28 Dec 2026 – 3 Jan 2027):** 12–16 second videos. Follow brand/short-format-playbook.md; it overrides the 35–50 second length and spoken CTA for these days only.
+
 ## Offers & CTAs
 - **Primary CTA:** Comment an answer to the closing question.
 - **Secondary CTAs:** Follow for one every day at 7:30 PM; save it for tomorrow morning; send it to a friend who needs it.
