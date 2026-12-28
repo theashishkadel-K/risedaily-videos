@@ -93,5 +93,5 @@ export function make(W){
     else{rink(t,'hero');me.root.position.set(8.6,0,-9.6);const u=ss(tWait,tWait+.75,t),q=(t-tOnly)/(W.dur-tOnly);me.root.rotation.set(0,PI*.12,0);me.body.rotation.set(0,0,0);me.pose(cheer(t));cf.visible=t>tOnly;light(V(10,0,-11.5),16,lerp(1100,1500,u));const o=.1+cl(q,0,1.2)*.5;
       const hi=V(10.4,11.5,-9.2),lo=V(8.6+Math.sin(o)*3.5,.62,-9.6+Math.cos(o)*3.7);cam.position.copy(cut(hi,lo,u));cam.up.set(0,1,0);const la=cut(V(10.4,0,-12.2),V(8.6,1.28,-9.6),u);cam.lookAt(la);cam.fov=lerp(46,42,u);halo.position.set(8.6,1.5,-10.1);halo.material.opacity=.5*ss(tOnly-.2,tOnly+.5,t)}
     if(t<tYears-.06||t>tBack-.06)$('tag').style.opacity=0;
-    cam.updateProjectionMatrix();r.render(sc,cam);cc(t)}
+    cam.updateProjectionMatrix();if(sc===A&&cf.visible){const M4=new THREE.Matrix4(),P=new THREE.Vector3();for(let i=0;i<NC;i++){cf.getMatrixAt(i,M4);P.setFromMatrixPosition(M4);if(P.distanceTo(cam.position)<2.4){M4.makeScale(0,0,0);cf.setMatrixAt(i,M4)}}cf.instanceMatrix.needsUpdate=true}/*near cam*/r.render(sc,cam);cc(t)}
 }
