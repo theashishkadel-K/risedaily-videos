@@ -1,8 +1,52 @@
-{"paras":[
-{"text":"Watch the guy in last place. In ten seconds, he wins Olympic gold.","pause":0.25},
-{"text":"He's fifteen metres behind, with one corner left. And then, everyone in front of him falls.","pause":0.25},
-{"text":"Steven Bradbury glides past, for gold. But it wasn't just luck.","pause":0.3},
-{"text":"Years earlier, a skate blade cut his leg open. A hundred and eleven stitches. Then he broke his neck, and doctors said he'd never skate again.","pause":0.3},
-{"text":"He came back anyway. And here's the twist. Staying last was his plan.","pause":0.3},
-{"text":"You don't have to be the fastest. Just be the last one standing.","pause":0.35},
-{"text":"Send this to the friend who never quits.","pause":0.7}]}
+{
+ "paras": [
+  {
+   "text": "Watch the guy in last place.",
+   "pause": 0.3
+  },
+  {
+   "text": "In ten seconds, he wins Olympic gold.",
+   "pause": 0.45
+  },
+  {
+   "text": "He's fifteen metres behind, with one corner left.",
+   "pause": 0.35
+  },
+  {
+   "text": "And then, everyone in front of him falls.",
+   "pause": 0.4
+  },
+  {
+   "text": "Steven Bradbury glides past, for gold.",
+   "pause": 0.55
+  },
+  {
+   "text": "But it wasn't just luck.",
+   "pause": 0.55
+  },
+  {
+   "text": "Years earlier, a skate blade cut his leg open. A hundred and eleven stitches.",
+   "pause": 0.45
+  },
+  {
+   "text": "Then he broke his neck, and doctors said he'd never skate again.",
+   "pause": 0.6
+  },
+  {
+   "text": "He came back anyway.",
+   "pause": 0.5
+  },
+  {
+   "text": "And here's the twist. Staying last was his plan.",
+   "pause": 0.6
+  },
+  {
+   "text": "You don't have to be the fastest. Just be the last one standing.",
+   "pause": 0.55
+  },
+  {
+   "text": "Send this to the friend who never quits.",
+   "pause": 0.9
+  }
+ ]
+}
