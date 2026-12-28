@@ -12,6 +12,7 @@ HOOK RULES (user feedback 28 Dec: "I don't see any hook"; these override any wea
 - Two open loops: when the first one closes (about second 10), open the second in the same breath ("But it wasn't just luck.") and close it only in the last 6 seconds with a true twist.
 - The whole hook sentence is on screen at frame 0. The ending cuts back to the opening shot so the replay feels continuous.
 - The promise must be literally true: check the countdown against the final timings, and never tease something the video doesn't deliver.
+ENDING (user feedback 28 Dec): last 6 seconds = the twist, then one short quotable line that turns it into a lesson ("You don't have to be the fastest. Just be the last one standing."), then ask for a share with a specific friend in mind ("Send this to the friend who never quits."). Vary the wording and the final shot per video. Put the either-or question in the caption, not the last line.
 Steps:
 1. Voice: script like brad.json (2-3 natural sentences per paragraph). `python3 voice2.py brad.json b6 6 1.08` writes b6.wav and b6_words.json. Speaker 6, speed 1.08. Read the printed transcript: it must match the script. Never pitch-shift.
 2. Timings: copy b6_words.json to w.json, fix spellings, add "chunks" (caption phrases of 2-5 words, same word count in order; use _ for a space inside one token).
