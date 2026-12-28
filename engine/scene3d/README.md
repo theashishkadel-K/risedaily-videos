@@ -13,6 +13,13 @@ HOOK RULES (user feedback 28 Dec: "I don't see any hook"; these override any wea
 - The whole hook sentence is on screen at frame 0. The ending cuts back to the opening shot so the replay feels continuous.
 - The promise must be literally true: check the countdown against the final timings, and never tease something the video doesn't deliver.
 ENDING (user feedback 28 Dec): last 6 seconds = the twist, then one short quotable line that turns it into a lesson ("You don't have to be the fastest. Just be the last one standing."), then ask for a share with a specific friend in mind ("Send this to the friend who never quits."). Vary the wording and the final shot per video. Put the either-or question in the caption, not the last line.
+EMOTION (user feedback 28 Dec: "I am not able to connect emotionally"). Every video must make the viewer feel something:
+- After the hook, stop listing facts and go inside ONE vulnerable moment the person really described (fear, shame, loneliness), told as they felt it.
+- Show faces: lib.js figures have face({open,sad,smile,look,tear}) and bare(true) to take the helmet off. Hold a close-up on the face in the hardest moment and in the payoff. Show the person alone and small before showing them win.
+- The payoff is what it MEANT to them (their own sourced words, paraphrased), not the trophy.
+- Then turn to the viewer once: "So if you feel like ... right now, ...".
+- Music: music.py (needs `apt-get install fluidsynth fluid-soundfont-gm`, `pip install mido`): soft piano, strings only rising at the payoff, silence before the turn. Write new chords and cue words per story; duck it under the voice and re-run the speech recogniser on the final mix.
+- Slower, softer delivery in the tender lines (speed 0.85-0.88 per paragraph in the script json). Length up to 45 s is fine for these; this overrides any 40 s limit elsewhere.
 Steps:
 1. Voice: script like brad.json (1-2 sentences per paragraph, pause 0.3-0.6 s after each). `python3 voice2.py brad.json b6 6 0.92` writes b6.wav and b6_words.json. Speaker 6, speed 0.92. PACE (user feedback 28 Dec: "voice over is too fast"): 150-165 words per minute over the whole file including pauses; compute it and fix the script or speed if it is above 165. Never speed the voice up to hit a length: cut words, or let the video run longer (up to about 40 s). Read the printed transcript: it must match the script. Never pitch-shift.
 2. Timings: copy b6_words.json to w.json, fix spellings, add "chunks" (caption phrases of 2-5 words, same word count in order; use _ for a space inside one token).
