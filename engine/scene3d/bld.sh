@@ -1,0 +1,4 @@
+# bld.sh NN name stills t,t,t | bld.sh NN name full "File name"
+n=$1; mkdir -p p$n; npx esbuild $2.js --bundle --format=iife --global-name=S --outfile=p$n/b.js 2>&1 | grep -iA6 error; cp p.html p$n/; cd p$n
+if [ "$3" = stills ]; then rm -rf s; node ../r.js ../w$n.json s $4 | tail -1; c=$(ls s|wc -l); ffmpeg -v error -y -pattern_type glob -i 's/*.jpg' -vf scale=${5:-230}:-1,tile=${6:-11}x$(( (c+${6:-11}-1)/${6:-11} )) -frames:v 1 ../st$n.png
+else node ../r.js ../w$n.json v.mp4 | tail -1; ffmpeg -v error -y -i v.mp4 -i ../a$n.m4a -c:v libx264 -preset medium -crf 20 -pix_fmt yuv420p -c:a copy -movflags +faststart -shortest "../out/$4.mp4"; ffprobe -v error -show_entries format=duration,size -of csv=p=0 "../out/$4.mp4"; python3 /tmp/glitch.py "../out/$4.mp4" | tail -1; ffmpeg -i "../out/$4.mp4" -af volumedetect -vn -f null - 2>&1 | grep mean_v; fi

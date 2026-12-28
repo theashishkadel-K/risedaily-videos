@@ -27,3 +27,9 @@ Steps:
 4. Stills: `node r.js w.json s1 0,1,2...` (LOOK at them), then full: `node r.js w.json v.mp4` (about 4 frames/s; set BR to a local Chrome headless shell if the default path is missing).
 5. Sound: `python3 amb.py b6.wav a.m4a "0,11.9;19.6,26.7" 9.76,23.5` (quiet crowd bed only; no whoosh/boom), then mux at crf 20.
 Figures are abstract and jointed: no real person's likeness, no logos, no flags, nothing gory.
+
+FASTER BATCH (from 28 Dec): kit.js (stage, world, props, crowd, confetti, poses, put, blink) + v21.js..v26.js as worked examples; each still needs its own world.
+- `scripts.py` writes sNN.json (paras + music cues). `bash prep.sh NN` = voice, timings, piano score, mix (wNN.json, aNN.m4a). It re-makes the voice every time: always render AFTER the last prep run, and check aNN.m4a exists before rendering, or captions drift.
+- `bash bld.sh NN vNN stills 0,2,4...` then LOOK; `bash bld.sh NN vNN full "Day NN Name"`. Captions sit at 63-74% height: keep faces and key props above them, and big numbers clear of heads.
+- Backlit faces go black: put the sun or a fill light in front of the figure.
+- Never overwrite an approved video, and send every new one for approval.
