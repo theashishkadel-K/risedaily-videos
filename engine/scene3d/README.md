@@ -6,6 +6,12 @@ Setup (copy this folder to a working dir such as /home/claude/d3):
 - into /home/claude/vt download and untar from https://github.com/k2-fsa/sherpa-onnx/releases/download/ :
   `tts-models/sherpa-onnx-supertonic-3-tts-int8-2026-05-11.tar.bz2` (voice, MIT) and
   `asr-models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8.tar.bz2` (word timings)
+HOOK RULES (user feedback 28 Dec: "I don't see any hook"; these override any weaker hook advice):
+- Never open with a statement that is already complete ("He was dead last"). Open with a PROMISE or QUESTION the viewer can only settle by watching: "Watch the guy in last place. In ten seconds, he wins Olympic gold."
+- Show the promise: a pointer on the thing to watch and a live countdown or counter that really hits zero on the payoff.
+- Two open loops: when the first one closes (about second 10), open the second in the same breath ("But it wasn't just luck.") and close it only in the last 6 seconds with a true twist.
+- The whole hook sentence is on screen at frame 0. The ending cuts back to the opening shot so the replay feels continuous.
+- The promise must be literally true: check the countdown against the final timings, and never tease something the video doesn't deliver.
 Steps:
 1. Voice: script like brad.json (2-3 natural sentences per paragraph). `python3 voice2.py brad.json b6 6 1.08` writes b6.wav and b6_words.json. Speaker 6, speed 1.08. Read the printed transcript: it must match the script. Never pitch-shift.
 2. Timings: copy b6_words.json to w.json, fix spellings, add "chunks" (caption phrases of 2-5 words, same word count in order; use _ for a space inside one token).
