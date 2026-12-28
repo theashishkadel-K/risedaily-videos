@@ -25,32 +25,7 @@
    0.45
   ]
  ],
- "22": [
-  [
-   "He was |eighteen.|",
-   0.25
-  ],
-  [
-   "His father died in the night.",
-   0.5
-  ],
-  [
-   "The next day, his team |needed him.|",
-   0.3
-  ],
-  [
-   "So Virat Kohli walked out to bat.",
-   0.25
-  ],
-  [
-   "He made |ninety.|",
-   0.5
-  ],
-  [
-   "Some days, showing up is the |bravest thing| you'll ever do.",
-   0.5
-  ]
- ],
+ "22": [["Virat Kohli was |eighteen| when his |father died.|", 0.45], ["The next day, his team |needed him.|", 0.3], ["So he walked out to bat.", 0.25], ["He made |ninety.|", 0.5], ["Some days, showing up is the |bravest thing| you'll ever do.", 0.5]],
  "23": [
   [
    "Vince Lombardi's most famous line |wasn't his.|",

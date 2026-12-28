@@ -27,7 +27,7 @@ Exception: Day 20 uses Voice 1 (am_onyx 0.7 + am_fenrir 0.3, speed 0.97), as in 
 Compare with Days 13–19 on: YouTube views, Instagram average watch time as a share of video length, shares and saves.
 Keep the format only if it wins on most of these.
 
-## Draft scripts (spoken words; Day 20 approved by the owner on 26 Dec 2026, the rest not yet)
+## Draft scripts (spoken words; Day 20 approved by the owner on 26 Dec 2026, Days 21–26 on 28 Dec 2026)
 **Day 20, Shakespeare — title "Your Biggest Traitor"**
 There's a traitor in your life. It sounds exactly like you. Shakespeare named it. "Our doubts are traitors." You don't lose because you failed. You lose because you never tried.
 Source: Measure for Measure, Act 1, Scene 4.
@@ -36,7 +36,7 @@ Source: Measure for Measure, Act 1, Scene 4.
 The smartest person in the room just stopped learning. Know why? They needed to be right. The one who passed them asked one more question. Stay curious. Stay a beginner. That's how you catch them.
 
 **Day 22, Virat Kohli — title "He Still Went Out"**
-He was eighteen. His father died in the night. The next day, his team needed him. So Virat Kohli walked out to bat. He made ninety. Some days, showing up is the bravest thing you'll ever do.
+Virat Kohli was eighteen when his father died. The next day, his team needed him. So he walked out to bat. He made ninety. Some days, showing up is the bravest thing you'll ever do.
 Source: https://www.espncricinfo.com/story/kohli-overcomes-personal-tragedy-608921 (age, night before, 90). Handle with respect; no dramatised grief.
 
 **Day 23, Vince Lombardi — title "Wanting To Win"**
