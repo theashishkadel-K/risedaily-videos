@@ -1,0 +1,2 @@
+set -e; for n in "$@"; do python3 align.py s$n.json /home/claude/vt/v${n}_words.json w$n.json >/dev/null; python3 score.py s$n.json w$n.json m$n.wav 2>/dev/null
+ffmpeg -v error -y -i /home/claude/vt/v$n.wav -i m$n.wav -filter_complex "[0:a]aresample=44100,apad=pad_dur=0.1,asplit=2[v][k];[1:a]aresample=44100,volume=8dB[m];[m][k]sidechaincompress=threshold=0.045:ratio=3:attack=60:release=600[d];[v][d]amix=inputs=2:duration=longest:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[o]" -map "[o]" -ar 44100 -c:a aac -b:a 192k a$n.m4a; done; ls -la a3?.m4a

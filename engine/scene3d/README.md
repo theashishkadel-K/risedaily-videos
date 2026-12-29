@@ -1,6 +1,16 @@
 # 3D story engine + "Story" voice (from 28 Dec 2026)
 Worked example: bradbury.js (Day 20). Every video needs its OWN world, figures, colours, HUD and camera moves; reuse lib.js, never a finished scene.
 
+STORY RULE (user feedback 29 Dec, STRONGEST RULE, applies to EVERY video, never ask or be told again): "where are the hooks, emotional story connect... do I have to tell you always". The Day 21-26 first versions were rejected because one narrator listed facts. Every video must be told like the Shackleton series and v51-v56:
+- Tell it as SCENES, not a summary: a person wants something, something goes wrong, someone else speaks or acts, it gets worse, then the turn.
+- At least two characters on screen, and one to three short SPOKEN LINES in their own voice (`"sid"` per paragraph in voice3.py: narrator 6; men 5, 7, 8; women 1, 4). Quotes must be real and sourced; otherwise the narrator paraphrases. Never invent dialogue.
+- Hook = one person in trouble plus an open question, never a trivia line. Good: "The phone rings. It's the job that could save him. But he can't go. He has no shoes." / "His father died this morning. He's 18. And he's going out to bat." Bad: "Guess how much it wins."
+- Find the small human DETAIL nobody knows (the wrong alarm, the $1.50 shoes, the broken crayon promise) and build the story on it. Search for it before writing.
+- A new question every 8-12 seconds. One silent, close, vulnerable moment. The payoff is a person's kindness or meaning, not the trophy. If the name is a surprise, reveal it late.
+- Length 65-75 s is fine for these; 150-160 words per minute.
+- Series: natural cliffhanger that cuts to black mid-action. No "PART x" labels on screen; part number only in title and caption.
+- Worked examples: scripts_v2.py + v51-v56.js (single stories), scripts_series.py + ser.js + v41-v45.js (series). `bash voi.sh NN` = voice, timings, mix. `bash sheet.sh NN` = contact sheet; LOOK at it before the full render.
+
 Setup (copy this folder to a working dir such as /home/claude/d3):
 - `npm i three@0.170 playwright-core esbuild`; `pip install --break-system-packages sherpa-onnx soundfile scipy numpy`
 - into /home/claude/vt download and untar from https://github.com/k2-fsa/sherpa-onnx/releases/download/ :

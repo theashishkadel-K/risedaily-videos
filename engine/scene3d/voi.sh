@@ -1,0 +1,1 @@
+for n in "$@"; do (cd ../vt && python3 voice3.py /home/claude/d3/s$n.json v$n 6 0.92 2>/dev/null | head -1 | cut -c1-6); python3 align.py s$n.json ../vt/v${n}_words.json w$n.json | head -1; bash mix.sh $n >/dev/null || echo MIXFAIL $n; done
