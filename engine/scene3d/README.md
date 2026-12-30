@@ -51,3 +51,12 @@ FASTER BATCH (from 28 Dec): kit.js (stage, world, props, crowd, confetti, poses,
 - `bash bld.sh NN vNN stills 0,2,4...` then LOOK; `bash bld.sh NN vNN full "Day NN Name"`. Captions sit at 63-74% height: keep faces and key props above them, and big numbers clear of heads.
 - Backlit faces go black: put the sun or a fill light in front of the figure.
 - Never overwrite an approved video, and send every new one for approval.
+
+## TWO-PERSON RULE (user, 30 Dec 2026, upset that it was missing)
+A second person who only appears is not a two-person story. In every script:
+- BOTH people are in the opening lines and in the first shot or two.
+- BOTH speak, each in their own voice, with real sourced words. If only one has a findable quote, choose another story.
+- They do something to or for each other, and the other one reacts. The turning point happens between them, not to one of them.
+- The closing line is about the two of them ("One girl fell. Two girls finished.").
+Before voicing, ask: if I cut the second person, does the story still work? If yes, rewrite it.
+Worked examples: scripts_n2.py.
