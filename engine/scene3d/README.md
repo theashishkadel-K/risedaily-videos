@@ -7,9 +7,17 @@ STORY RULE (user feedback 29 Dec, STRONGEST RULE, applies to EVERY video, never 
 - Hook = one person in trouble plus an open question, never a trivia line. Good: "The phone rings. It's the job that could save him. But he can't go. He has no shoes." / "His father died this morning. He's 18. And he's going out to bat." Bad: "Guess how much it wins."
 - Find the small human DETAIL nobody knows (the wrong alarm, the $1.50 shoes, the broken crayon promise) and build the story on it. Search for it before writing.
 - A new question every 8-12 seconds. One silent, close, vulnerable moment. The payoff is a person's kindness or meaning, not the trophy. If the name is a surprise, reveal it late.
-- Length 65-75 s is fine for these; 150-160 words per minute.
+- Length: 40-55 s for single stories from 4 Jan 2027 (see AUDIENCE RULES); 150-160 words per minute.
 - Series: natural cliffhanger that cuts to black mid-action. No "PART x" labels on screen; part number only in title and caption.
 - Worked examples: scripts_v2.py + v51-v56.js (single stories), scripts_series.py + ser.js + v41-v45.js (series). `bash voi.sh NN` = voice, timings, mix. `bash sheet.sh NN` = contact sheet; LOOK at it before the full render.
+
+AUDIENCE RULES (user approved 30 Dec after comparing with similar channels; apply to every video from 4 Jan 2027, together with the STORY RULE; where lengths differ, these win):
+1. LENGTH 40-55 s finished, about 100-135 spoken words. Keep the same slow voice; cut words, never speed up. Why: similar Shorts that broke out ran 30-60 s; ours at 75 s held viewers for only 38%. (Shackleton parts keep their own length.)
+2. TWO PEOPLE: build the story on the bond between two people (father and son, mother and daughter, rivals, coach and player, friends). Not just "he failed, then he won". The bond is the hook and the payoff.
+3. LESS-USED STORIES: before choosing, search YouTube for "<name> animation shorts". Skip the story if 10 or more similar Shorts exist, unless there is a true angle nobody has used. Prefer Nepali and South Asian true stories when well sourced. Calendar topics that fail this test: propose a replacement to the user, do not swap silently.
+4. FIRST FRAME: an object or action that explains the trouble with the sound off (like an empty chair with a name card), already moving from frame 0. Never one sad person standing still.
+5. PINNED QUESTION: give one short personal question per video, ready to paste as the pinned YouTube comment.
+6. LANGUAGE: English only (user, 30 Dec). No Hindi or Nepali versions.
 
 Setup (copy this folder to a working dir such as /home/claude/d3):
 - `npm i three@0.170 playwright-core esbuild`; `pip install --break-system-packages sherpa-onnx soundfile scipy numpy`
@@ -29,9 +37,9 @@ EMOTION (user feedback 28 Dec: "I am not able to connect emotionally"). Every vi
 - The payoff is what it MEANT to them (their own sourced words, paraphrased), not the trophy.
 - Then turn to the viewer once: "So if you feel like ... right now, ...".
 - Music: music.py (needs `apt-get install fluidsynth fluid-soundfont-gm`, `pip install mido`): soft piano, strings only rising at the payoff, silence before the turn. Write new chords and cue words per story; duck it under the voice and re-run the speech recogniser on the final mix.
-- Slower, softer delivery in the tender lines (speed 0.85-0.88 per paragraph in the script json). Length up to 45 s is fine for these; this overrides any 40 s limit elsewhere.
+- Slower, softer delivery in the tender lines (speed 0.85-0.88 per paragraph in the script json). Length 40-55 s (AUDIENCE RULES).
 Steps:
-1. Voice: script like brad.json (1-2 sentences per paragraph, pause 0.3-0.6 s after each). `python3 voice2.py brad.json b6 6 0.92` writes b6.wav and b6_words.json. Speaker 6, speed 0.92. PACE (user feedback 28 Dec: "voice over is too fast"): 150-165 words per minute over the whole file including pauses; compute it and fix the script or speed if it is above 165. Never speed the voice up to hit a length: cut words, or let the video run longer (up to about 40 s). Read the printed transcript: it must match the script. Never pitch-shift.
+1. Voice: script like brad.json (1-2 sentences per paragraph, pause 0.3-0.6 s after each). `python3 voice2.py brad.json b6 6 0.92` writes b6.wav and b6_words.json. Speaker 6, speed 0.92. PACE (user feedback 28 Dec: "voice over is too fast"): 150-165 words per minute over the whole file including pauses; compute it and fix the script or speed if it is above 165. Never speed the voice up to hit a length: cut words, up to 55 s at most. Read the printed transcript: it must match the script. Never pitch-shift.
 2. Timings: copy b6_words.json to w.json, fix spellings, add "chunks" (caption phrases of 2-5 words, same word count in order; use _ for a space inside one token).
 3. Scene: write <name>.js exporting make(W) -> t => draw. Time every hit from W.words. Bundle: `npx esbuild <name>.js --bundle --format=iife --global-name=S --outfile=b.js`
 4. Stills: `node r.js w.json s1 0,1,2...` (LOOK at them), then full: `node r.js w.json v.mp4` (about 4 frames/s; set BR to a local Chrome headless shell if the default path is missing).
